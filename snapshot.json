@@ -3,13 +3,9 @@
   "sessionKey": "86df6e0ec8c75debc74db217ec5b2048cd58fb341d40b4bd03a58043f911dc10",
   "branch": "snapshots/f6ac102b-20261130T164906393Z-86df6e0ec8c7",
   "firstSharedAt": "2026-11-30T16:49:06.393Z",
-  "createdAt": "2026-11-30T16:49:04.408Z",
+  "createdAt": "2026-11-30T16:52:09.186Z",
   "title": "对话快照",
   "messages": [
-    {
-      "role": "assistant",
-      "text": "PUBLIC-A-BEFORE-TOOL"
-    },
     {
       "role": "assistant",
       "text": "PUBLIC-A-ASSISTANT-1"
