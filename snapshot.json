@@ -3,7 +3,7 @@
   "sessionKey": "578b4797965deb8de7e6a7e22b7d03bcf4b5dd41b8ad60249d3f9dbf5c261b45",
   "branch": "snapshots/554ca06c-20261130T161356373Z-578b4797965d",
   "firstSharedAt": "2026-11-30T16:13:56.373Z",
-  "createdAt": "2026-11-30T16:13:54.539Z",
+  "createdAt": "2026-11-30T16:14:59.192Z",
   "title": "合成会话 A",
   "messages": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "role": "assistant",
-      "text": "SYNTHETIC-A-V1"
+      "text": "SYNTHETIC-A-V2"
     }
   ]
 }
