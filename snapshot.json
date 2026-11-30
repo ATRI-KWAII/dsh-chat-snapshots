@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "sessionKey": "b8ff738bb02b1892a9b8d56928659104bf9ab0c49420acc92fa96a6752277125",
+  "branch": "snapshots/de948614-20261130T161900160Z-b8ff738bb02b",
+  "firstSharedAt": "2026-11-30T16:19:00.160Z",
+  "createdAt": "2026-11-30T16:18:26.655Z",
+  "title": "合成会话 B",
+  "messages": [
+    {
+      "role": "user",
+      "text": "这是工单 #2 的合成验收会话。"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-B-V1"
+    }
+  ]
+}
