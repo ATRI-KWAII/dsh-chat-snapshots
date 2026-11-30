@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "sessionKey": "fb6ab519d12bd398d8e3d287a386432953f621976d374a57d442e8d622cd5425",
+  "branch": "snapshots/20828faa-20261130T180535115Z-fb6ab519d12b",
+  "firstSharedAt": "2026-11-30T18:05:35.115Z",
+  "createdAt": "2026-11-30T18:05:31.869Z",
+  "title": "对话快照",
+  "messages": [
+    {
+      "role": "user",
+      "text": "Synthetic snapshot image test."
+    },
+    {
+      "role": "assistant",
+      "text": "Synthetic assistant reply."
+    }
+  ],
+  "images": [
+    {
+      "role": "user",
+      "file": "6c4c4c66794b00fbc551799fa9564e1ddb35785ae46ecdc537821e5f25f5dc0c.png"
+    },
+    {
+      "role": "assistant",
+      "file": "d5233442f613d8f242ded5bd732f04b99cdf2e66eb500a74a87f8c9b45b2368f.png"
+    },
+    {
+      "role": "assistant",
+      "file": "9aaab23518814525be910b5b6c3889216e0a7c8b4df3c8ec396e70b557d3f6a8.png"
+    }
+  ]
+}
