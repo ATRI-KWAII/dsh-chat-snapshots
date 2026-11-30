@@ -1,0 +1,242 @@
+{
+  "format": 1,
+  "sessionKey": "aa82b61d84c80b2d50694be6195eabefe26c0012a1a8d6fdf96b1f8e29f70d33",
+  "branch": "snapshots/4ab08443-20261130T165459324Z-aa82b61d84c8",
+  "firstSharedAt": "2026-11-30T16:54:59.324Z",
+  "createdAt": "2026-11-30T16:54:57.354Z",
+  "title": "对话快照",
+  "messages": [
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-BEFORE-TOOL"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-1"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-2"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-2"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-3"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-3"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-4"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-4"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-5"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-5"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-6"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-6"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-7"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-7"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-8"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-8"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-9"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-9"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-10"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-10"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-11"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-11"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-12"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-12"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-13"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-13"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-14"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-14"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-15"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-15"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-16"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-16"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-17"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-17"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-18"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-18"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-19"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-19"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-20"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-20"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-21"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-21"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-22"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-22"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-23"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-23"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-24"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-24"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-25"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-25"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-26"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-26"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-27"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-27"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-28"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-28"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-C-USER-29"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-C-ASSISTANT-29"
+    }
+  ]
+}
