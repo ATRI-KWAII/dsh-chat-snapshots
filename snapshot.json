@@ -1,0 +1,730 @@
+{
+  "format": 1,
+  "sessionKey": "86df6e0ec8c75debc74db217ec5b2048cd58fb341d40b4bd03a58043f911dc10",
+  "branch": "snapshots/f6ac102b-20261130T164906393Z-86df6e0ec8c7",
+  "firstSharedAt": "2026-11-30T16:49:06.393Z",
+  "createdAt": "2026-11-30T16:49:04.408Z",
+  "title": "对话快照",
+  "messages": [
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-BEFORE-TOOL"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-1"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-2"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-2"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-3"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-3"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-4"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-4"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-5"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-5"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-6"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-6"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-7"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-7"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-8"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-8"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-9"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-9"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-10"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-10"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-11"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-11"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-12"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-12"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-13"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-13"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-14"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-14"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-15"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-15"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-16"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-16"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-17"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-17"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-18"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-18"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-19"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-19"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-20"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-20"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-21"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-21"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-22"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-22"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-23"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-23"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-24"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-24"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-25"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-25"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-26"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-26"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-27"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-27"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-28"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-28"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-29"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-29"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-30"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-30"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-31"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-31"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-32"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-32"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-33"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-33"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-34"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-34"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-35"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-35"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-36"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-36"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-37"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-37"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-38"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-38"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-39"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-39"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-40"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-40"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-41"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-41"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-42"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-42"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-43"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-43"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-44"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-44"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-45"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-45"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-46"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-46"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-47"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-47"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-48"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-48"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-49"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-49"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-50"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-50"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-51"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-51"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-52"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-52"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-53"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-53"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-54"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-54"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-55"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-55"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-56"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-56"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-57"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-57"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-58"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-58"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-59"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-59"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-60"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-60"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-61"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-61"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-62"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-62"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-63"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-63"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-64"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-64"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-65"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-65"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-66"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-66"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-67"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-67"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-68"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-68"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-69"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-69"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-70"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-70"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-71"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-71"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-72"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-72"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-73"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-73"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-74"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-74"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-75"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-75"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-76"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-76"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-77"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-77"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-78"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-78"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-79"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-79"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-80"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-80"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-81"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-81"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-82"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-82"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-83"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-83"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-84"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-84"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-85"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-85"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-86"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-86"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-87"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-87"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-88"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-88"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-89"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-89"
+    },
+    {
+      "role": "user",
+      "text": "PUBLIC-A-USER-90"
+    },
+    {
+      "role": "assistant",
+      "text": "PUBLIC-A-ASSISTANT-90"
+    }
+  ]
+}
