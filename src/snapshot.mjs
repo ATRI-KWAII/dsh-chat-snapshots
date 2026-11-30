@@ -1,9 +1,12 @@
 import { createHash } from 'node:crypto';
+import { imageFilePattern } from './snapshot-images.mjs';
 
 export const branchPattern = /^snapshots\/[A-Za-z0-9_-]{8}-\d{8}T\d{9}Z-[a-f0-9]{12}$/;
 export const commitPattern = /^[a-f0-9]{40}$/;
 
-/** @typedef {{ createdAt: string, title: string, messages: { role: 'user' | 'assistant', text: string }[] }} SnapshotContent */
+/** @typedef {'user' | 'assistant'} SnapshotRole */
+/** @typedef {{ createdAt: string, title: string, messages: { role: SnapshotRole, text: string }[] }} SnapshotText */
+/** @typedef {SnapshotText & { images?: { role: SnapshotRole, file: string }[] }} SnapshotContent */
 
 export function sessionKey(sessionId) {
   if (typeof sessionId !== 'string' || !/^[A-Za-z0-9][A-Za-z0-9_-]{7,127}$/.test(sessionId)) {
@@ -25,12 +28,13 @@ export function compactTimestamp(value) {
 }
 
 /** @param {SnapshotContent} content */
-export function snapshotContent({ createdAt, title, messages }) {
+export function snapshotContent({ createdAt, title, messages, images = [] }) {
   timestamp(createdAt);
-  if (typeof title !== 'string' || !title.trim() || !Array.isArray(messages) || !messages.length) {
-    throw new TypeError('A snapshot requires a title and at least one message');
+  if (typeof title !== 'string' || !title.trim() || !Array.isArray(messages) || !Array.isArray(images)
+      || (!messages.length && !images.length)) {
+    throw new TypeError('A snapshot requires a title and at least one message or image');
   }
-  return {
+  const content = {
     createdAt,
     title,
     messages: Array.from(messages, message => {
@@ -42,6 +46,16 @@ export function snapshotContent({ createdAt, title, messages }) {
       return { role, text };
     }),
   };
+  if (images.length) {
+    content.images = Array.from(images, image => {
+      const { role, file } = image ?? {};
+      if (!['user', 'assistant'].includes(role) || typeof file !== 'string' || !imageFilePattern.test(file)) {
+        throw new TypeError('Each image requires a user or assistant role and a content-addressed asset name');
+      }
+      return { role, file };
+    });
+  }
+  return content;
 }
 
 export function parseSnapshot(raw, expectedBranch, key) {

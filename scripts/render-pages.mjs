@@ -1,5 +1,6 @@
 import MarkdownIt from 'markdown-it';
 import { commitMarker } from '../src/snapshot.mjs';
+import { imageFilePattern } from '../src/snapshot-images.mjs';
 
 const markdown = new MarkdownIt({ html: false, breaks: true });
 const escapeHtml = markdown.utils.escapeHtml;
@@ -68,6 +69,12 @@ const style = `
     position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; white-space: nowrap;
   }
   .prompt { margin: 0; white-space: pre-wrap; }
+  .images { margin-top: 1.65rem; }
+  .images h2 { margin-block: 0 .6rem; font-size: 1.1rem; }
+  .images ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 12rem), 1fr));
+    gap: 1rem; margin: 0; padding: 0; list-style: none; }
+  .images a { display: block; color: var(--accent); text-underline-offset: .15em; }
+  .images img { display: block; max-width: 100%; max-height: 24rem; border: 1px solid var(--rule); border-radius: .6rem; }
   .prose > :first-child { margin-top: 0; }
   .prose > :last-child { margin-bottom: 0; }
   .prose p, .prose ul, .prose ol, .prose blockquote, .prose pre, .table-scroll { margin-block: 0 1rem; }
@@ -122,7 +129,7 @@ export function renderHome() {
   return page('对话快照', '<h1>对话快照</h1>', '<p>使用分享链接打开一份对话快照。</p>');
 }
 
-export function renderSnapshot({ title, createdAt, messages }, commit) {
+export function renderSnapshot({ title, createdAt, messages, images = [] }, commit) {
   const time = createdAtFormat.format(new Date(createdAt));
   const conversation = messages.map(({ role, text }) => {
     const [label, content] = role === 'user'
@@ -133,9 +140,15 @@ export function renderSnapshot({ title, createdAt, messages }, commit) {
       ${content}
     </article>`;
   }).join('\n');
+  const gallery = images.filter(({ file }) => imageFilePattern.test(file)).map(({ role, file }) => {
+    const label = role === 'user' ? '用户图片' : '助手图片';
+    const url = `assets/${file}`;
+    return `<li><a href="${url}"><img src="${url}" alt="" loading="lazy">${label}</a></li>`;
+  }).join('\n');
   return page(title, `
       <h1>${escapeHtml(title)}</h1>
       <p class="snapshot-meta"><span>快照创建于 <time datetime="${escapeHtml(createdAt)}">${time} UTC</time></span>
         <span>${messages.length} 条消息</span></p>`,
-    `<section class="conversation" aria-label="对话正文">${conversation}</section>`, commitMarker(commit));
+    `${conversation ? `<section class="conversation" aria-label="对话正文">${conversation}</section>` : ''}
+    ${gallery ? `<section class="images"><h2>图片</h2><ul>${gallery}</ul></section>` : ''}`, commitMarker(commit));
 }
