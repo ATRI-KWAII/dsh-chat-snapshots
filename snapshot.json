@@ -3,7 +3,7 @@
   "sessionKey": "914d4ab8c78fb711ed06f780affd94a345f92e5b56235b48d7e2a8c1a50fd543",
   "branch": "snapshots/50bc14cc-20261201T120451401Z-914d4ab8c78f",
   "firstSharedAt": "2026-12-01T12:04:51.401Z",
-  "createdAt": "2026-12-01T12:03:34.818Z",
+  "createdAt": "2026-12-01T12:05:42.613Z",
   "title": "合成会话 A",
   "messages": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "role": "assistant",
-      "text": "SYNTHETIC-A-V1"
+      "text": "SYNTHETIC-A-V2"
     }
   ],
   "changes": [
@@ -25,29 +25,13 @@
           "text": "+KEEP-DIFF"
         }
       ]
-    },
-    {
-      "path": "drop-fixture.txt",
-      "patches": [
-        {
-          "turn": 1,
-          "source": "workspace",
-          "text": "+REMOVE-DIFF"
-        }
-      ]
     }
   ],
   "summary": [
     {
-      "text": "SYNTHETIC-SUMMARY-KEEP",
+      "text": "SYNTHETIC-SUMMARY-V2",
       "sources": [
-        "bf0ff255d2e1e705a05ebba9108b53e43ac649091db67612c091ea3ca1327f13"
-      ]
-    },
-    {
-      "text": "SYNTHETIC-SUMMARY-REMOVE",
-      "sources": [
-        "ad494f03682de011d0fd5b923bd35a8efe97cc443a30d70288b1c2fe58f39d43"
+        "d84f0dd00b4724cc07c3d99a59f8eab71a887ac16674d208f5cef599c30dc159"
       ]
     }
   ],
@@ -55,10 +39,6 @@
     {
       "role": "user",
       "file": "d969979afd1a8581870b2de1cca6be01a3f03fe5755f131a7cdf3ac57b2a05f4.png"
-    },
-    {
-      "role": "assistant",
-      "file": "ef1955ae757c8b966c83248350331bd3a30f658ced11f387f8ebf05ab3368629.gif"
     }
   ]
 }
