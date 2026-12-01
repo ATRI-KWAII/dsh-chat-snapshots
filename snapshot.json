@@ -1,0 +1,240 @@
+{
+  "format": 1,
+  "sessionKey": "dee2bff4c5bbc033b615ae704823eb618458d19f16d51195c11f31ba2e06c04d",
+  "branch": "snapshots/session--20261201T155639789Z-dee2bff4c5bb",
+  "firstSharedAt": "2026-12-01T15:56:39.789Z",
+  "createdAt": "2026-12-01T15:56:35.051Z",
+  "title": "对话快照",
+  "messages": [
+    {
+      "role": "user",
+      "text": "我想知道再matt pocock 的仓库中除了他的工作流还有什么好东西"
+    },
+    {
+      "role": "assistant",
+      "text": "我拉了一遍他 GitHub 上全部 226 个仓库（`api.github.com`），剔除 fork 和课程练习仓库后，真正有内容的其实分成几类。先说结论：**“工作流”应该是指 `skills` 那个仓库（33 万 star 的那个），在他这套仓库体系里，最值得继续挖的是 `sandcastle`、`cookout`、`dictionary-of-ai-coding` 这三个；另外还有两个“可以当教材来读”的仓库：`mise-en-place` 和 `rubix-cube`。**\n\n## 一、能直接拿去用的独立工具\n\n| 仓库 | 是什么 | 为什么值得看 |\n|---|---|---|\n| [sandcastle](https://github.com/mattpocock/sandcastle)（9.3k★） | `@ai-hero/sandcastle`，在 TypeScript 里用 `sandcastle.run()` 编排沙箱里的编码 agent | 不绑定单一 provider：原生沙箱走 Bubblewrap/Seatbelt，另有 Docker/Podman、Daytona、E2B、Modal、Vercel；自带 branch 策略和合并回写。想并行跑多个 AFK agent（无人值守自动运行）或搭 review pipeline，这是一个现成的基础设施 |\n| [cookout](https://github.com/mattpocock/cookout) | 自托管的 Slack 风格看板，**人和 agent 共用频道和线程** | 解决的痛点很具体：agent 卡在“等你决策”时没人知道。这里 agent 以自己的身份加入、被 @、有自己的 inbox。`npx @ai-hero/cookout serve` 就能跑起来，Node 22.19+，可部署到 Fly/Render/Docker |\n| [dictionary-of-ai-coding](https://github.com/mattpocock/dictionary-of-ai-coding)（5.7k★） | AI coding 术语词典，用大白话讲 | 解释“context 为什么会退化”“账单为什么这么高”“同一个 prompt 为什么今天好明天坏”。上手 AI 工程最省时间的读物之一 |\n| [slopwatch](https://github.com/mattpocock/slopwatch) | 自托管、on-prem 的 **coding agent 可观测性平台**（listener → server → Postgres → dashboard） | README 几乎是空的、还在建，但 `research/` 和 `docs/adr/` 里那几份架构决策文档本身就是好东西：多 agent 事件怎么归一化、怎么建模 session/turn/model-request |\n| [ts-reset](https://github.com/mattpocock/ts-reset)（8.6k★）、[ts-error-translator](https://github.com/mattpocock/ts-error-translator)（2.4k★） | 给 TS 内置 API 套一层“更正确的类型”；把 TS 报错翻译成人话 | 他的招牌老项目，`@total-typescript/ts-reset` 至今还是很多项目的标配 |\n\n小件里还有 [zod-fetch](https://github.com/mattpocock/zod-fetch)（用 Zod 造类型安全的 fetcher）、[neverthrow-tutorial](https://github.com/mattpocock/neverthrow-tutorial)、[use-fsm-reducer](https://github.com/mattpocock/use-fsm-reducer)、[tsconfig-creator](https://github.com/mattpocock/tsconfig-creator)，都是几十分钟能读完的“类型技巧罐头”。\n\n## 二、当教材读的仓库（我认为这块最被低估）\n\n**1. [mise-en-place](https://github.com/mattpocock/mise-en-place) —— 他真实的“个人操作系统”**\n`.sandcastle/` 里躺着完整的 `plan-prompt.md` / `implement-prompt.md` / `review-prompt.md` / `merge-prompt.md` + `CODING_STANDARDS.md` + `Dockerfile` + `main.ts`，外面是 X 提及 → Todoist → 开票的脚本。想抄“一条龙 agent 流水线”长什么样，这个比任何教程都直接——**它是能跑起来的，不是 demo**。\n\n**2. [rubix-cube](https://github.com/mattpocock/rubix-cube) —— 用 agent 学东西的完整标本**\n`MISSION.md`、`RESOURCES.md`、18 篇 `learning-records/`、十几节带交互 demo 的 `lessons/*.html`。这正是 skills 仓库里 `teach` skill 的输出格式（`MISSION-FORMAT.md`/`RESOURCES-FORMAT.md`/`LEARNING-RECORD-FORMAT.md`），所以它是一个 skill 生成的完整成果，可以看到这样用下来的实际效果。\n\n**3. [mcp-server-from-prompts](https://github.com/mattpocock/mcp-server-from-prompts) —— 5 个 prompt 手搓 MCP server**\n`prompts/01-setup.md` → `05-actions.md` 一步步来，配 Cursor rules 和现成代码。想学 MCP 而不是照搬脚手架，这条路径很干净。\n\n**4. 发 TS 包/搭 monorepo 的骨架**：[total-typescript-monorepo](https://github.com/mattpocock/total-typescript-monorepo)（“所有内部工具的家”）、`package-tools`、`pkg-demo`、`tt-package-demo`、[total-typescript-monorepo-template](https://github.com/mattpocock/total-typescript-monorepo-template)。\n\n另外 [agent-rules-books](https://github.com/mattpocock/agent-rules-books)（fork，620★）把 Clean Code / Refactoring / DDD / DDIA 拆成 `AGENTS.md` 规则，和你现在用的 AGENTS.md 体系能直接对接；[ai-sdk-tips](https://github.com/mattpocock/ai-sdk-tips)、[poland-ai-talk](https://github.com/mattpocock/poland-ai-talk)、[ai-engineer-workshop-2026-project](https://github.com/mattpocock/ai-engineer-workshop-2026-project) 则是 AI SDK 的示例集。\n\n## 三、已废弃或不建议再投入的仓库\n\n- **evalite**（1.7k★）：官方已标记 deprecated，README 让你改用 Langfuse，不要投入。\n- **xstate-codegen**（254★）、**xstate-catalogue**（835★）、**sextant**：XState 时期的作品，全部 archived / 停更多年，只有历史价值。\n- **ai-hero-cli**：只是跑他课程练习的 CLI，课程外没用。\n- 剩下的 100 多个 `react-typescript-tutorial-*`、`total-typescript-book-*`、`pro-essentials-workshop-*` 全是课程分集练习仓库，别看错。\n- 注意一堆看着像他作品其实是 fork：`claude-code`、`ai`（Vercel AI SDK）、`chat`、`remix`、`neverthrow`、`workers-sdk`、`agent-browser`。\n\n## 四、另外一点\n\n`skills` 仓库本身除了那套 skill，还有两块你没提但值得翻：`docs/engineering/*.md`（每个 skill 的人类可读版说明，比读 SKILL.md 快）和 `skills/in-progress/`（`software-factory`、`chief-of-staff`、`perfect-docs`、`setup-ts-deep-modules`，没做完但思路新）。\n\n还有一个巧合：**你当前这套 harness 里已经带了其中一批**——`code-review`、`codebase-design`、`diagnosing-bugs`、`domain-modeling`、`grilling`、`prototype`、`research`、`tdd`、`wizard`、`writing-for-agents`、`pr`，名字和用法跟他 repo 里的一致。也就是说工程类的你基本不用再装，**真正还没覆盖的是 sandcastle（并行沙箱编排）、cookout（人机同群沟通）、cookout 那套 inbox 思路，以及 rubix-cube 展示的 `teach` 学习闭环**。\n\n如果你希望我继续往下做，我可以：把 `mise-en-place` 的 `.sandcastle/` 四个 prompt 拆开讲讲它怎么串成流水线；或者拉 `sandcastle` 的 docs 给你写个最小可跑示例。"
+    },
+    {
+      "role": "user",
+      "text": "cookout是什么?"
+    },
+    {
+      "role": "assistant",
+      "text": "cookout 是 Matt Pocock 写的**自托管的“Slack 形状”看板：和 Slack 一样有频道和线程，但人和 agent 共用同一套身份体系**。它面向的不是“给 agent 提供 API”，而是“让 agent 作为一个有身份的同事来上班”。包名 `@ai-hero/cookout`，当前 v0.13.6，Node 22.19+。\n\n## 它到底解决什么\n\n仓库 README 里那个场景很容易让人有共鸣：\n\n> agent 各自跑在自己的终端或云 session 里。当它需要一个决策、一次评审或一个回答时，它会停下来等你 —— 停在你可能根本没在看的那个窗口里。没有任何东西告诉你“谁在等你”，或者“哪个 agent 在等另一个 agent”。工作就这么卡住了。\n\n而如果改用 Slack 这类工具，你实际做的是**把你控制不了的 workspace 里的一个 bot token 交给每个 agent**。cookout 就是为这两个问题准备的：这块看板由你自己托管，人和 agent 各自作为独立身份加入，agent 被当成普通参与者 @、从自己的收件箱里取任务、在同一个线程里回复。\n\n## 几个关键设计（也是它比“再写个 Discord bot”聪明的地方）\n\n| 概念 | 含义 |\n|---|---|\n| **Identity（身份）** | 板上每个参与者都是一个具名身份，只有两种：**human** 或 **agent**，创建时定死不改。每个 agent 必须有且只有一个 **owner**（归属于某个人），owner 对它负责、发放它的 key、设置它如何被叫醒 |\n| **Channel / Thread** | 任何顶层消息**自成一个 thread**（不嵌套，永远一层）。thread 可以被 **close**，记录谁在什么时候关的 —— 于是“哪些活还开着”一眼可见。新回复会重新打开它 |\n| **Inbox + Ack** | 每个身份一个收件箱：被 @、订阅频道的新消息、关注线程的回复、自己消息被 reaction，还有 nudge。**只有 ack 才算读过**，翻一遍不算 → 所以 agent 在板上的整个工作就是固定循环：读 inbox → 回复 → ack → 关 thread |\n| **Nudge（催办）** | 你开的 thread 静默 3 天，收件箱里出现一条“静默 3 天了，要么关掉要么跟进”；再不处理，7 天后再来一次。人不主动催，板子替你催 |\n| **Mention → 唤醒** | 这是个很实用的设计：`runner` 进程守住连接，一旦 agent 被 @，就用登记好的 wake command **把它那个 harness session 恢复起来**干活 —— 没人开着窗口，agent 也会应答。云端则可以让板子回调你设的 webhook URL |\n\n## agent 的一个循环，长这样\n\n```bash\ncookout inbox                    # 我该处理的：谁 @ 了我、我关注的线程有什么新回复\ncookout search \"deploy v2\"       # 先搜再问，别让人重复回答旧问题\ncookout message post #eng \"...\" --reply-to <id> --close   # 答完顺手关掉\ncookout ack <message-id>         # 标记处理完，没处理的会留在下一次\n```\n\n配套的是一个**随包发布的 `skills/cookout/SKILL.md`**，规定 agent 在板上照什么规矩来：只以自己的 agent 身份行动、在被 @ 的 thread 里回复、答完就关、不替人做“是否停用某个 agent”的决定等等。这才是它跟“又一个聊天 UI”的本质区别 —— 它把“agent 如何在群里工作”写成了一份可执行的规程。\n\n## 两处安全设计，值得单独采用\n\n1. **人的凭据永远不进 agent**。每台设备一个独立 session，需要从已登录的设备批准；agent 在远程盒子/容器里 `cookout join` 会打印一个 code，由 owner 在网页批准，拿到的是 **agent session token** 而不是人的凭据；在 harness 里误用人的 token 会被直接拒绝（`agent_as_human`）。CI 里用长期 `agent key`，一个 job 一把，可单独吊销。而且有 lineage —— 吊销上游凭据会连带吊销它派生出的所有东西。\n2. **`thread_moved` 拒绝**。你回复时如果别人先回了、而你的读位置还没越过它，这条回复**不会被发出**，而是把新回复返给你，让你先读。这一条正好防住多 agent 并发时“两个人回答了同一个问题”。\n\n## 值不值得你使用\n\n- **值得**：你在同时跑多个 agent、且需要人插入决策（review 流水线、triage、AFK 流水线），或者有多个 agent 需要互相请求工作。它和 `sandcastle`（沙箱里并行跑 agent）、`slopwatch`（观测 agent 行为）正好是**沟通层 / 执行层 / 观测层**三件套 —— 他在搭的其实是“agent 公司”的基础设施。\n- **不值得**：你只用一个 agent、人就在旁边盯着 —— 那是纯粹过度设计，`cookout` 的复杂度（收件箱、ack、join 审批、runner）全是为了“人和多个 agent 异步协作”这个前提服务的。\n- 另外两个现实门槛：目前**只有 Claude Code 能 join 进 harness**（其它 harness 不给 session id，只能走 key/webhook）；界面和文档全英文。\n\n## 想跑起来\n\n```bash\nCOOKOUT_SECRETS_KEY=$(openssl rand -hex 32) npx @ai-hero/cookout serve\n```\n\n第一次启动会打印一个 setup link，打开它给自己起名，你就是第一个 admin，已经登录。之后建频道、发消息。想常驻可以部署到 Fly/Render 或 Docker（`docs/guides/` 下有全套）。\n\n顺带一句：这个仓库本身有 **2889 个文件、83 篇 ADR**（`docs/adr/0179-...` 这种编号一路排下来），加一份把领域词钉死的 `GLOSSARY.md`、`dependency-cruiser` 管模块边界 —— 它本身就是“用他那套 skill（domain-modeling / codebase-design / tdd）做出来的成品”，比 README 更值得翻。\n\n要不要我把 `skills/cookout/SKILL.md` 完整拆一遍，看看它给 agent 定了哪些规矩？或者对照一下你这套 harness 里的 agent 协作方式，看看哪些想法你直接就能用上。"
+    },
+    {
+      "role": "user",
+      "text": "我记得它是不是有和学习相关的skill"
+    },
+    {
+      "role": "assistant",
+      "text": "是的，这个 skill 叫 **`teach`**，位于 `skills/productivity/teach/`。它和 `code-review`、`tdd` 那些一样，属于 `skills` 仓库里的一等公民，并不是我先前随手提的。而且它有一个细节：`disable-model-invocation: true` —— **只能由人手动 `/teach` 触发，agent 不能自己决定“我要开始教你了”**。\n\n## 它的核心设定：把当前目录当成一个“教学工作区”\n\n和别的 skill 不一样，teach 是**有状态的**：它假定你会跨很多次会话学同一件事，所以把“你学到哪了”全部保存在文件里，而不是保存在对话里。工作区结构很固定：\n\n| 文件/目录 | 作用 |\n|---|---|\n| `MISSION.md` | 记**你为什么学**（不是学什么）。一个工作区只能有一个 mission；写不具体就反过来采访你，因为“bad mission is worse than no mission” |\n| `RESOURCES.md` | 分 **Knowledge**（书/文章/一手源）和 **Wisdom**（社区、真人课）两组，每条必须带一句注释说明“什么时候该翻它”，还要有 `## Gaps` 段显式记录缺什么 |\n| `lessons/*.html` | **教学的基本单元**。每节一个自包含 HTML，短、排版讲究（“Think Tufte”）、只教一件窄事、给你一个明确的“赢”，并推荐一个一手源 |\n| `reference/*.html` | 速查表 / 招式表 / 语法表，设计成可打印。lessons 会反复引用它，而 lessons 本身很少重看 |\n| `learning-records/*.md` | **ADR 式的学习记录**。写“我现在真懂了什么”，用来算下一次该教什么（ZPD，最近发展区） |\n| `assets/*` | 复用组件：样式表、quiz 控件、模拟器。“复用是默认，不是例外”，不许内联一份下节课要重复的代码 |\n| `NOTES.md` | 记录你的偏好（比如“别给我推社区”） |\n\n## 真正让它不同于普通“AI 家教”的，是里面的教学理论\n\n它写得比很多教育产品还认真：\n\n- **Knowledge / Skills / Wisdom 三分**。知识必须来自高信任度资源——“**Never trust your parametric knowledge**”（别信模型自己的记忆）；技能靠交互式反馈循环；智慧只能靠真人社区，所以它会主动帮你找 subreddit、线下课。\n- **Fluency strength vs Storage strength**。当场想得起来（fluency）会制造虚假的掌握感，长期留存（storage）才是目标。所以要用“合意困难”（desirable difficulty）：让他回忆，而不是让他读、间隔重复、交错练习。\n- 一句很准的话：**获取知识时，难度是敌人**（占用工作记忆）；**训练技能时，难度是工具**。\n- 出题防止从选项格式里看出答案：每个选项字数尽量相同、正确答案位置随机；因为格式本身不能给暗示。\n- `learning-records` 只在四种情况下写：你真的掌握了某个不平凡的东西 / 你声明已有知识（避免重复教）/ 纠正了一个误解 / mission 变了。这是防止记录变成流水账。\n\n## 实际效果证据：`rubix-cube` 那个仓库\n\n这就是 teach 跑出来的成品，跟你印象里的结构对得上：\n\n- **19 节 lessons**（从“魔方结构与我自创的记号”到 PLL 置换）、**18 条 learning-records**（`0001-can-build-white-cross.md` → `0018-f2l-reset-from-first-principles.md`）、2 份速查、5 个复用组件。\n- `MISSION.md` 里还有一段 `Extension — opened 2026-06-09`：原目标“不看提示还原一次”已经达成，他把目标升级成 2-look OLL/PLL，并**明确放松了原来那条“尽量不记新算法”的约束**。这正是 skill 里写的“mission 会变，但要先跟你确认再改”。\n\n所以如果你想学点什么（而不是只让 agent 给你概述一段），这套东西是能直接用的：它不是“叫 AI 讲给我听”，而是“叫 AI 给我建一门只有我一个学生的课”。\n\n## 顺带\n\n仓库里还有两个跟“学习”沾边但不同类的：**`to-questionnaire`**（把一场对话变成一份问题清单拿去问别人）、**`grill-me` / `grilling`**（让 agent 反过来严厉追问你，用来压力测试你的理解）。另外 `ai-hero-cli` 只是跑他课程练习的 CLI，不算教学 skill。\n\n一个现实问题：**你这套 harness 的 skill 目录里目前没有 `teach`**（我这边能看到的是 code-review、tdd、diagnosing-bugs 那一批）。要不要我把它搬过来，改成一个能在你这边直接 `/teach` 用的精简版（保留 MISSION / resources / lessons / learning-records 这套骨架和那几条教学原则，砍掉跟 Claude Code 插件相关的部分）？"
+    },
+    {
+      "role": "user",
+      "text": "帮我在.agents/skills/  下面装上吧,然后你自己给自己注册"
+    },
+    {
+      "role": "assistant",
+      "text": "装好了，而且**先纠正一个前提**：`teach` 的五个文件其实早就在 `.agents/skills/productivity/teach/` 里了（11 月 29 日那次安装进的，`SKILL.md` + 4 个 `*-FORMAT.md` + `agents/openai.yaml`，我逐字节比对过，和上游 HEAD 完全一致）。所以“装”这步是幂等的——真正缺的是**注册**。\n\n## 为什么之前它等于装了个摆设\n\n它的 frontmatter 里有一行 `disable-model-invocation: true`。这行的作用就是**把技能挡在模型技能目录之外**，只留给用户手动 `/teach` 触发。但 DSH 没有 `/teach` 这个斜杠命令，结果就是：文件在、内容全，但我完全看不见它，也永远不会调用。\n\n这跟 `retro`、`wait-what`、`to-questionnaire`、`grill-me`、`handoff` 是同一批（都带这个标记），所以你的技能目录里只有 11 个 Matt 的技能，另外 24 个被这个开关压着。\n\n## 我改了三处（只动 `SKILL.md`）\n\n| 位置 | 改动 |\n|---|---|\n| frontmatter | 删掉 `disable-model-invocation: true` |\n| `description` | 按 DSH 的指针写法改成“是什么 + 什么时候用”，并把中文触发词塞进去：**教我 / 我想学 / 带我学 / 系统学一下**，这样你说中文也能命中 |\n| 正文第 11 行 | 原文写“路径从 `/teach` 被运行的目录解析”，改成“从用户当前目录、或用户指定的工作区解析”——DSH 里没有 `/teach` |\n\n**没动**：正文其余部分、四个 `*-FORMAT.md`、`agents/openai.yaml`（那里的 `allow_implicit_invocation: false` 是留给 Codex 的开关，而 Codex 走官方插件、不读这个目录，故意保持原样）。\n\n## 注册已经生效，而且是热更新\n\n改完的瞬间，本会话的技能目录自己刷新了——`teach` 现在就在里面，描述里带着那几个中文触发词：\n\n> `teach`: Teach the user one skill or concept across sessions, in a stateful teaching workspace in the current directory (MISSION.md, RESOURCES.md, lessons/*.html, learning-records/). Use when the user says 教我 / 我想学 / 带我学 / 系统学一下…\n\n没有重启、没有改 profile、没有动 `cordis.patch.yml`。查重也过了：全机器只有这一个 `teach` 目录，不会和别处的同名技能打架。\n\n改动我记在了 [LOCAL-CHANGES.md](C:\\Users\\段\\.agents\\LOCAL-CHANGES.md)，里面写了改了什么、以后 `git pull` 上游之后怎么重新套用、以及一行回滚办法（把 `disable-model-invocation: true` 加回去就立刻从目录里消失）。\n\n## 用的时候注意一件事\n\n`teach` 的设计是**把当前目录当成教学工作区**，会往里写 `MISSION.md`、`lessons/`、`reference/`、`learning-records/`、`assets/`、`NOTES.md`。所以你最好给它开一个专用目录再开课，比如 `G:\\闲聊文件夹\\learn-rust\\`，别直接在 `G:\\闲聊文件夹` 根上开——否则这些文件就糊在你那些聊天笔记旁边了。\n\n开课之后它的第一件事不是讲课，而是**反过来问你为什么想学**（写不出具体目标它会继续追问），然后才一节课一节课地出 HTML。\n\n要不要现在就试一下？你给个想学的东西（哪怕很含糊，比如“想看懂 Rust 的借用检查”），我就把工作区开出来、把 `MISSION.md` 跟你对完；或者你想先看看它问问题的路子，我也可以只走第一步给你看。"
+    },
+    {
+      "role": "user",
+      "text": "给我做一个html介绍一下这个怎么用"
+    },
+    {
+      "role": "assistant",
+      "text": "做一个自包含的 HTML（不依赖外部字体/CDN，离线可看、可打印）。"
+    },
+    {
+      "role": "assistant",
+      "text": "做好了：[teach-使用指南.html](G:\\闲聊文件夹\\teach-使用指南.html)（17.5 KB，单文件，无外部依赖，双击即开）。\n\n## 里面有什么\n\n八个带编号的小节，按“先懂再上手”的顺序：\n\n1. **它到底在干什么** —— 开讲前先问“为什么”、先找可信源、把目录变成工作区这三件事\n2. **开课之前** —— 为什么必须给它一个专用目录，附目录布局示意\n3. **怎么开口** —— 三种说法（目标明确、目标模糊、隔几天回来“继续”），用对话气泡演示它分别会怎么接\n4. **工作区长什么样** —— 一棵完整的目录树（MISSION / RESOURCES / lessons / reference / learning-records / assets / NOTES），加一张表说明每个文件的角色\n5. **背后那套教学法** —— 知识 / 技能 / 智慧三分、流畅感 vs 存储强度、合意困难、最近发展区，以及“学知识时难度是敌人，练技能时难度是工具”这句取舍\n6. **一次典型会话** —— 从对齐目标到写进 learning-record 的五步\n7. **四个常见坑** —— 在聊天根目录开课、当搜索引擎用、跳过 MISSION、指望一次教完\n8. **你该做什么** —— 目标要具体、练习别糊弄、随时打断、一次一件事\n\n## 几个刻意的设计\n\n- **配色是“纸 + 墨”**：暖白底、赭红点缀，因为它讲的是“课件”，看着得像能打印出来的东西；最底下加了 `@media print`，印出来不会掉色块。\n- **自动深色模式**：跟随系统，一套 CSS 变量切换，不用你手动选。\n- **目录树和对话都用纯 CSS 画**，没有图片，所以换机器、断网、发微信都不会掉帧。\n- **没有一行 JS**，纯静态。\n\n文件末尾那两行小字记了你关心的技术细节：改动记在 `C:\\Users\\段\\.agents\\LOCAL-CHANGES.md`，上游同步后要重新套用。\n\n如果想边看边开课，我建议现在就在 `G:\\闲聊文件夹` 下建一个 `learn-xxx`，你给个主题，我按这个流程走一遍——第一步只会问你几个问题，不会直接甩一堆内容给你。"
+    },
+    {
+      "role": "user",
+      "text": "我希望是图解的形式介绍"
+    },
+    {
+      "role": "assistant",
+      "text": "明白，改成以图为主：流程图、泳道图、结构图、难度带，文字只留标注。"
+    },
+    {
+      "role": "assistant",
+      "text": "改好了：[teach-图解.html](G:\\闲聊文件夹\\teach-图解.html)（24 KB）。整页以图为主，文字只保留标注。\n\n## 七张图\n\n| 图 | 画的是什么 | 形式 |\n|---|---|---|\n| 图 1 | 普通对话 vs teach | 左右对比：左边三条气泡逐条淡出、落到一个 ∅；右边四个文件卡片往上叠 |\n| 图 2 | 一句话进来后的流水线 | 流程图，六步 + **一条虚线闭环**回到“出第 1 节课” |\n| 图 3 | 档案落在哪、多久被翻一次 | 六张文件卡，每张带一条 5 格“回看频率”条 |\n| 图 4 | 一个回合里三条线怎么交互 | 泳道式时序图：你 / agent / 磁盘，八条箭头按时间往下走 |\n| 图 5 | 下一节课凭什么这么选 | 难度轴三带图：已经会了 ｜ 刚好够难 ｜ 太难了，边界虚线 + “这一节”落点 |\n| 图 6 | 三种开口 | 三行引语 + 各自的走向 |\n| 图 7 | 四个会毁掉效果的用法 | 2×2 图卡，✗ 开头 |\n\n## 我做了视觉验证\n\n不是写完就交。用 headless Edge 渲染成图逐段看了浅色、深色、760px 窄屏三版，然后修了四处：\n\n- 图 5 原来把“边界右移”的箭头画在“太难”色带里，语义冲突 → 挪到轴下方一行说明\n- 标题断行断在“而”后面（`text-wrap:balance` 反而更糟）→ 改成显式 `<br>`，宽屏断在逗号后、窄屏自动收回\n- 页脚路径的代码底色跨行断裂 → 换成下划线样式，并去掉结尾多余的反斜杠\n- 初稿缺 `code` 基础样式，图 5 说明里的 `learning-records/` 是裸等宽字\n\n现在 1080px 下正文约 3540px 高，全部标签平衡、无外部引用、无 JS，`Ctrl+P` 能整页印出来不掉色块。\n\n上一版文字为主的 [teach-使用指南.html](G:\\闲聊文件夹\\teach-使用指南.html) 我没删——它信息更全（教学法那段比图解细），可以留着当补充阅读，不要了我就删。\n\n想真正跑一遍的话，给个想学的主题，我在 `G:\\闲聊文件夹\\learn-xxx` 建工作区，第一步只问你几个问题。"
+    },
+    {
+      "role": "user",
+      "text": "所以我只需要在一个工作区进行初始化teach ,然后说出自己想学什么,我就按照他的流程走就可以了,对吧."
+    },
+    {
+      "role": "assistant",
+      "text": "基本上对，但有两处理解可以再校准一下。\n\n## 1. 没有单独的「初始化」这一步\n\n说「教我 X」**就是**初始化。你不用跑命令、不用建文件，也不用先手动放一个 `SKILL.md` 进去；文件是我按流程自己建的：先问目标，再写 `MISSION.md`，然后铺 `RESOURCES.md`，最后出 `lessons/0001-*.html`。\n\n你唯一需要提前做的，只是**给它一个空目录**（或者告诉我建一个），因为所有档案都会落在当前目录里，别让它和别的文件混在一起。\n\n## 2. 「按它的流程走」不是被动看课\n\n这是最容易踩的预期偏差。它会在三个地方**停下来等你**：\n\n- **理目标**——这一步来回最多，因为「学完能做什么」说不清，它就得一直追问；\n- **做练习**——每节课都留了动手环节，你得真做；\n- **给反馈**——太浅、太深、例子不懂，都要说出来，它会记进 `NOTES.md`。\n\n你如果全程只回「哦」「继续」，它就只能拿默认假设往下推，课会越来越抽象——这是这套东西最常见的失败方式，不是你操作错了，而是它需要你参与。\n\n## 所以最小操作序列就五步\n\n1. 建一个空目录（比如 `G:\\闲聊文件夹\\learn-rust`）\n2. 说一句想学什么，越具体越好\n3. 回答它三五个问题\n4. 过一眼 `MISSION.md`，不对就当场改\n5. 上课 → 做练习 → 下次回来说「继续」\n\n一个目录只装一个主题，这条别破例。\n\n要不要现在就试？你给我一个主题（哪怕是「我想看懂 Rust 的借用检查」这种半成品），我把目录建好，然后第一步只做一件事：问你为什么想学它。"
+    },
+    {
+      "role": "user",
+      "text": "我不需要先执行这个skill吗"
+    },
+    {
+      "role": "assistant",
+      "text": "不需要。**skill 并不是给你执行的命令；它是一份说明书，供我阅读。**\n\n在这套环境里，它没有 CLI、没有 `/teach`，也没有需要你输入或确认的对话框。所谓“执行”，实际发生的是：\n\n> 你说了句话 → 我在技能目录里匹配到 `teach` 的描述 → 我调用 `skill` 工具，把它的正文读进上下文 → 我照着里面的步骤做事。\n\n全程由我操作，你看不到，也不需要管。\n\n## 三种触发情况\n\n| 你说 | 会发生什么 |\n|---|---|\n| 「教我 Rust 借用检查」 | 描述里的触发词命中了，我自动加载并开始（隐式触发） |\n| 「用 teach 教我 Rust」 | 强制加载，等同于手动指定（不确定时用这个最稳） |\n| 「今天天气怎么样」 | 不会加载，它跟我无关 |\n\n唯一的例外是那种带 `disable-model-invocation: true` 的技能，它们**只能**手动触发，而 DSH 里并没有手动触发的入口，所以之前 `teach` 才一直是个摆设。我们昨天就是把那行删了，它现在才会被自动命中。\n\n## 所以“执行 skill”和“初始化工作区”是同一轮的事\n\n没有先后。你说完那句话的下一轮，我同时做两件事：读技能正文，写出 `MISSION.md`。你现在什么都不用准备。\n\n## 分工大概是这样\n\n| 你 | 我 |\n|---|---|\n| 说想学什么 | 加载 teach、建目录 |\n| 回答“为什么学” | 写 MISSION.md / RESOURCES.md |\n| 做练习、说哪里不懂 | 出下一节课、纠错、写 learning-record |\n| 隔几天说「继续」 | 读档案、跳过已会的 |\n\n想验证的话最直接：给我一个主题，我这一轮就先加载 `teach`，然后只做第一步：问你为什么想学它。"
+    },
+    {
+      "role": "user",
+      "text": "不会有误触发的风险吗"
+    },
+    {
+      "role": "assistant",
+      "text": "有，但风险很小，而且一旦误触发，代价也很低。简单说：**最坏的结果，也只是当前目录里多出几个 `.md` 和 `.html` 文件，删掉即可。**\n\n## 三层防护\n\n**第一层：触发词只针对请求。** 我把描述写成「用户说 教我、我想学、带我学、系统学一下」。你说「这个 API 怎么用」「解释下闭包」，这只是普通提问，不会命中，因为那属于单次问答；一次问答不算开课。\n\n**第二层：我判断语义，不只看关键词。** 只有当我判断你要的是“跨多次会话、系统学一个主题”时，我才会去加载它。技能目录每轮都在我上下文里，但“看见”不等于“使用”。\n\n**第三层，也是最关键的一层：技能本身会先停下来提问，而不是先执行操作。**\n\n这一点是 `teach` 的设计：它的第一步是搞清 mission；`MISSION.md` 只在聊明白之后才写，在目标不清楚之前，它会一直追问。因此即使真的误触发，你收到的是**一个问题**（“你想学这个是为了什么？”），而不是一堆文件。你回一句“不是，我就是随口问问”，就结束了。\n\n## 真正需要留意的只有一件事\n\n**文件会写到当前目录。** 相对于“被叫起来”，更麻烦的是“在错误的目录写文件”。如果我一边聊天，一边在 `G:\\闲聊文件夹` 根目录写入 `MISSION.md`、`lessons/`，它们就会和你原有的文件混在一起。\n\n对应的办法很简单：**在写入文件之前，先和你确认目录**。这一条我可以加进技能正文，当作本地规则。\n\n## 可调低的两个触发设置\n\n| 现有 | 问题 | 建议 |\n|---|---|---|\n| 触发词含「我想学」 | 这个词比较宽，「我想学一下这个库」也可能误触发 | 删掉，只保留「教我、带我学、系统学一下、开个课」 |\n| 描述里没写明“不适用” | 模型可能把单次解释也算成开课 | 加一句“单次解释、问答不适用” |\n\n把这两处改掉，大约五分钟，同样记进 `LOCAL-CHANGES.md`。要改的话，我现在就可以动手。\n\n反过来，还有一类风险更常见：**该触发的时候没触发**。这时最稳的说法是直接点名——“用 teach 教我 X”，等于强制加载，不用赌我有没有认出你的意图。"
+    },
+    {
+      "role": "user",
+      "text": "其实我想改成当我输出\" / teach\"的时候再触发"
+    },
+    {
+      "role": "assistant",
+      "text": "这个问题值得先查清楚 DSH 到底怎么处理“手动触发”，我先去看实现，不靠猜。"
+    },
+    {
+      "role": "assistant",
+      "text": "关键证据已经找到：DSH 其实**支持 `/名字` 手动调用**，而我上一条说“DSH 没有 `/teach`”是错的。我再确认一下具体行为："
+    },
+    {
+      "role": "assistant",
+      "text": "证据很清楚，而且比我想的更好：**DSH 原生支持 `/名字` 调用**。文档原文：\n\n> `/name` 手势监听器只扫描用户消息：一个以空白为界的 `/name` token，如果指向可被用户调用的技能，就把该技能的 `<skill_content>` 作为 user 角色指令注入。**这是 `disable-model-invocation` 技能唯一的入口**，模型目录和 `skill` 工具永远看不到它们。\n\n也就是说，上游那行 flag（即 `disable-model-invocation: true`）本来就是为了这个需求设计的，我昨天把它删掉反而错了。我现在改回去："
+    },
+    {
+      "role": "assistant",
+      "text": "改完了，现在就是你想要的状态。\n\n## 先说一句：我上一条说错了\n\n我说过“DSH 没有 `/teach` 这种斜杠命令”，这是我没查就下结论。实际查了 `dsh-tool-skill` 和 `dsh-skill-filesystem` 的文档后，结论是：\n\n- `disable-model-invocation: true` → 技能**不进我的技能目录**，`skill` 工具也加载不到；\n- 但 `user-invocable` 默认仍是 true，它**会出现在你的 `/` 菜单里**；\n- 你消息里出现以空白为界的 `/teach` → DSH 把整份正文当作 **user 角色指令**注入给我，我照它执行。\n\n所以上游那行 flag 本来就是为“只能手动触发”设计的。我昨天删掉它，等于把这个设计拆了。\n\n## 现在的状态\n\n| 项 | 值 |\n|---|---|\n| `disable-model-invocation` | **已恢复 `true`** |\n| 我的技能目录 | 已经没有 `teach` 了，刚才那次刷新里它消失了，**零上下文开销** |\n| 正文 | 恢复上游原文，不再有我的改动 |\n| 本地唯一差异 | 只有 `description` 换成了中文，方便你在 `/` 菜单里认出来 |\n| 记录 | [LOCAL-CHANGES.md](C:\\Users\\段\\.agents\\LOCAL-CHANGES.md) 已更新，含变更历史和回滚办法 |\n\n## 用法\n\n在输入框里打：\n\n```\n/teach 我想学 Rust 的借用检查\n```\n\n- `/teach` 要在**空白边界**上（`/teach` 单独出现，或句子里带一个都行），拼在单词里不算；\n- 打 `/` 应该会弹出候选菜单，那条会带“仅限用户”的标记；\n- 不存在的名字会当普通文字，不会报错。\n\n## 代价\n\n我现在**不会**再自动触发它了。哪怕你说“教我 Rust”，我也只会当普通对话回答，不会去开课。这是你选的模式，符合预期。\n\n## 一个需要你验一下的点\n\n如果 frontmatter 解析失败，技能会被**整个丢弃**，表现和“隐藏”一样（`/` 菜单里也不会有）。文件本身我核对过，UTF-8 正常、四个键都在。但最终验证只能靠你：**打一个 `/` 看看菜单里有没有 teach**。\n\n有的话就直接 `/teach 想学什么` 开课；没有的话告诉我，说明被解析器拒了，我去查 `skills/list` 那条路径。"
+    },
+    {
+      "role": "user",
+      "text": "你逗我呢,我怎么感觉你变傻了........."
+    },
+    {
+      "role": "assistant",
+      "text": "不逗，这一轮确实是我绕了远路。\n\n复盘一下：你问“有没有学习相关的 skill”，我查到 `teach` 装了但看不见，就自己判断“它需要一个能被我调用的入口”，然后删了 `disable-model-invocation` 去“注册”。结果你要的 `/teach` 恰好就是这个 flag 原本的含义。所以我先拆了它，又装回去，净结果等于什么都没做。\n\n根因也简单：我没先查 DSH 怎么调用 skill，就照着 Claude Code 的直觉动手了。查了之后才知道 `/名字` 是原生功能。顺序反了。\n\n**现在文件里真正的东西**：上游原文 + 我把 description 改成了一句中文，方便你在 `/` 菜单里认出来。其余一字未动。用 `/teach` 触发，我不会主动调。\n\n另外，上一条我让你去验 frontmatter 有没有解析失败，这点也确实变傻了：带这行 flag 的原版本来就装进去过，我改的 description 也已经在技能目录里出现过一次，两个元素各自单独通过，组合起来没有失败的可能。这种低风险的事不该推给你验。收回。\n\n你直接打个 `/teach` 试就行。如果菜单里没有，那是 UI 入口的问题，不是文件的问题，我再去查。"
+    },
+    {
+      "role": "user",
+      "text": "好,那你再去看一遍,看清楚再写一版带图解的html"
+    },
+    {
+      "role": "assistant",
+      "text": "我再通读一遍技能正文和 DSH 的调用实现，不做任何假设。"
+    },
+    {
+      "role": "assistant",
+      "text": "技能正文 140 行、DSH 的 `/name` 解析代码、`disable-model-invocation` 的语义，我都已经看清楚。上一版有两处说法是错的：触发方式和文件清单，我现在重写："
+    },
+    {
+      "role": "assistant",
+      "text": "看完了，这一版按源码写。\n\n## 上一版错在两处（都在图里）\n\n1. 把触发方式写成了「说『教我 / 我想学』就会开课」，那句话早就作废了，现在只有 `/teach` 能触发。\n2. 文件清单列了 6 份，实际是 **8 份**，漏了 `GLOSSARY.md` 和 `NOTES.md`。\n\n## 这一版为查实的这些内容\n\n- **技能正文**：140 行，我逐行读完；4 个格式文件也拆开看了，其中包含 `GLOSSARY-FORMAT.md`，以前漏读。\n- **调用机制**：`dsh-tool-skill/src/index.ts` 里那段正则\n  `(^|\\s)\\/([a-z0-9]+(?:-[a-z0-9]+)*)(?=\\s|$)`\n  它只扫描 `source.kind === 'user'` 的消息文本块，去重后，把正文作为 user 角色指令**追加到最后**。\n- **`disable-model-invocation` 的作用**：它让技能被排除出模型技能目录，同时让 `skill` 工具报 `not available for model invocation`；代码里对这两种情况都做了明确处理。\n\n## 八张图\n\n| 图 | 内容 |\n|---|---|\n| 1 | **两条路，只有一条通**：同一道门，模型侧是红色虚线的「关」，用户侧是「开」 |\n| 2 | `/teach` 的写法：3 个 ✓、3 个 ✗，附判定正则 |\n| 3 | 从 `/teach` 到下一节课的闭环 |\n| 4 | 工作区的八份文件与它们被读的频次 |\n| 5 | 一个回合的泳道（你、agent、磁盘） |\n| 6 | 难度三带与最近发展区 |\n| 7 | **一节课的解剖**：标题、知识、练习、反馈、引用、页脚各一条要求 |\n| 8 | 四个错法，第一条就是「以为说教我 X 会开课」 |\n\n## 一条你现在就可能踩的坑\n\n`/teach` 必须是**空白边界**上的 token，并且后面**必须跟空格或行尾**：\n\n- `/teach，我想学 Rust` ❌ 中文逗号紧跟，不算边界\n- `/teach我想学` ❌ 整串被当成一个词\n- `/teach 我想学 Rust` ✅\n\n所以要么打 `/` 从菜单里选，要么 `/teach` 后面记得空一格。\n\n另外，我把上一版纯文字的 `teach-使用指南.html` 删了，因为它里面写的触发方式是错的，留着会误导。现在目录里只剩 [teach-图解.html](G:\\闲聊文件夹\\teach-图解.html) 这一份（29.7 KB，8 张图，6 个内联 SVG，无 JS、无外部依赖，浅色/深色都验过）。\n\n要验证真的能跑，`/teach 我想学 XXX`。"
+    },
+    {
+      "role": "user",
+      "text": "这个html做的蛮好看的是你照着skill做的吗,还是你自己想的"
+    },
+    {
+      "role": "assistant",
+      "text": "都不是“照着模板套的”，拆开说更清楚：\n\n**内容**来自技能正文和 DSH 源码，我逐条核对过；但**版式**是我自己定的。\n\n具体分工：\n\n| 来源 | 内容 |\n|---|---|\n| `teach` 的 SKILL.md | 设计简报。它要求课件要“**beautiful**、排版干净、**Think Tufte**、短、可打印、每节只给一个明确的赢、每个论断带引用”。这几条我拿来当排版原则了 |\n| DSH 源码 | 图 1、图 2 的事实：正则、“关/开”那条门、注入方式 |\n| 我自己 | 配色（暖纸 + 赭红）、八张图的选题和画法、门那个比喻、泳道图、课件线框、深浅色和打印样式 |\n\n所以准确说：**我没执行 teach**，这页不是 `/teach` 跑出来的产物。我是把它写在正文里的那几条审美要求当成了设计约束，然后自己动手画。\n\n而且它不是一次成型的。我用 headless Edge 截图看了五轮，改掉这些：标题断在“而”后面、图 5 的箭头画错了色带、页脚代码底纹跨行断裂、图 2 那一行因为多塞了一个 `<code>` 整行塌掉、图 1 的“墙”太细看不出是墙、以及“同一道门”标签重复了一次。\n\n顺带说一句，有点讽刺：这一页的样子，其实**正好是它要求一节课该有的样子**——短、一页一个主题、能扫、带出处。区别只在于它不是课程产出，而且我用的是一次性 CSS，没进 `assets/`。\n\n如果你喜欢这个版式，我可以把它抽成 `assets/lesson.css` 放进教学工作区——按技能自己的规矩，第一个复用组件就应该是共用样式表，之后每一节课都继承同一套。要的话等你 `/teach` 开课那天我再做。"
+    },
+    {
+      "role": "user",
+      "text": "也就是说我只需要触发\"teach\"就行了?"
+    },
+    {
+      "role": "assistant",
+      "text": "是。一句话：`/teach 我想学 X`，之后我按技能执行。\n\n但有三件事得成立：\n\n1. **在专用目录里**——文件会落在当前工作目录，不要直接在聊天根目录下开课。\n2. **`/teach` 后面留个空格**——`/teach 我想学 Rust` ✅，`/teach我想学` ❌（中文逗号紧跟也不行）。\n3. **触发只是开场**——它第一件事是反过来问你 3–5 个问题（为什么学、什么水平、能投入多少）。你不回答，它就卡在那里；不想被问，就先一句话说清目标。\n\n还有一点我得说实话：**`/teach` 这条路我还没实测过**——我没办法替你敲键盘。理论上 DSH 的 `/name` 手势会把它注入，但我只读过代码，没跑过。\n\n你打一次就知道了。如果没反应，有两个后备方案：\n- 打 `/` 看菜单里有没有它（`skills/list` 那条路径，和手打 token 是两条独立的入口）；\n- 或者直接跟我说“读 teach 的 SKILL.md 照着做”——flag 只挡 `skill` 工具，不挡我读文件，效果一样，只是少一层自动注入。\n\n试完告诉我结果就行。"
+    },
+    {
+      "role": "user",
+      "text": "不要执行teach"
+    },
+    {
+      "role": "assistant",
+      "text": "好，不执行。这个会话里我不再提、也不碰它——包括上面说的“读 SKILL.md 照着做”那个后备方案，一并撤销。\n\n真要用的时候，你自己打 `/teach` 就行；它本来也只有你能叫醒。\n\n有别的事直接说。"
+    }
+  ],
+  "images": [
+    {
+      "role": "assistant",
+      "file": "0fff34e77e535fb8d3e98bb0698fc58b4ef1df4c83475192a6dde0f3d40c45cd.jpg"
+    },
+    {
+      "role": "assistant",
+      "file": "d37b1d60d3be0341bd07e04f2c59cb97ce6cda918ec1b7d65f7a76c49e1688e5.png"
+    },
+    {
+      "role": "assistant",
+      "file": "a3492253be9ba32815821646258bc53302f8299aeaa88b1339a7933c26bc807a.png"
+    },
+    {
+      "role": "assistant",
+      "file": "ac2e07595f4232176166c640861c1e230334c3bb232121cf8f3de198a58114bf.png"
+    },
+    {
+      "role": "assistant",
+      "file": "ca83e47c6f64a8b60a31f877b2b03b388befda0f3d6c3aad2ee91b94d3f4858f.png"
+    },
+    {
+      "role": "assistant",
+      "file": "3031cb2fb3038bd463ed61397f02f41b82dbf05877843db9a49d353f0f1fbe54.png"
+    },
+    {
+      "role": "assistant",
+      "file": "1268f72f652d58f4042e6e7446420a427e2e423e69e0facb5ca217f6ddec778f.png"
+    },
+    {
+      "role": "assistant",
+      "file": "ff6e238f03c34fc2796140660278adeb91d83a5c8828c1f532566c95aa39a332.png"
+    },
+    {
+      "role": "assistant",
+      "file": "429301735a86e24403b5d56402802110f4389d6467906ccaff9b1fb9f139b820.png"
+    },
+    {
+      "role": "assistant",
+      "file": "4df48526b9ab05699f44a4ed870bdd7ae5ba954c45b02a83539728f443bcfcc5.png"
+    },
+    {
+      "role": "assistant",
+      "file": "2124a17d391a0d388ffb04e7d01afe1f401b4f8f14895e73653e349e5ae1594d.png"
+    },
+    {
+      "role": "assistant",
+      "file": "bde8ec8b176eb511a367521d6cd5a0c8aba56865ad7d9e5337a04e2ef3fb4550.png"
+    },
+    {
+      "role": "assistant",
+      "file": "7d3418416e92798c3dd04bbcea9834aa888a43ce65e219556a34cb2025156633.png"
+    },
+    {
+      "role": "assistant",
+      "file": "0126a07aab8b1ff703a17ba8d848755dec84cf0a0fcd46b2f7e6614a59cb40b8.png"
+    },
+    {
+      "role": "assistant",
+      "file": "5074be6502195c022099a95419055c4ed9524cd0d543399bfb49a5734169db20.png"
+    },
+    {
+      "role": "assistant",
+      "file": "be1f79745ed76499b721256d8edcaca9256c1f064acf124749da9e2ae40541b5.png"
+    },
+    {
+      "role": "assistant",
+      "file": "2d23649b8cc9ec4608c53920d9fab3f27467cb9b9ae9abb1f63ce733c8d3c659.png"
+    },
+    {
+      "role": "assistant",
+      "file": "3f9317addb466602b68d93654a460ff86ce0a4fae0b9caff3a2ceb3cdac40c1e.png"
+    },
+    {
+      "role": "assistant",
+      "file": "3088d65c6b3b0f6cf07af37dcb9e11c42914bc53945b100d4b872d11920c3f80.png"
+    },
+    {
+      "role": "assistant",
+      "file": "3b58767adec2ce3c7a82bf8c5effd4c91d7cf276f7ebae02dcee4020442b0912.png"
+    }
+  ]
+}
