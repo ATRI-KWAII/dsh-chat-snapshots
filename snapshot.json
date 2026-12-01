@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "sessionKey": "3775f59ca590e6996efe8a914557ef2a11c5d78affee7b272161bd5cb634ab96",
+  "branch": "snapshots/0c761811-20261201T134242813Z-3775f59ca590",
+  "firstSharedAt": "2026-12-01T13:42:42.813Z",
+  "createdAt": "2026-12-01T13:40:54.379Z",
+  "title": "合成会话 A",
+  "messages": [
+    {
+      "role": "user",
+      "text": "这是工单 #8 的合成验收会话。"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-V1"
+    }
+  ],
+  "changes": [
+    {
+      "path": "keep-fixture.txt",
+      "patches": [
+        {
+          "turn": 1,
+          "source": "workspace",
+          "text": "+KEEP-DIFF"
+        }
+      ]
+    },
+    {
+      "path": "drop-fixture.txt",
+      "patches": [
+        {
+          "turn": 1,
+          "source": "workspace",
+          "text": "+REMOVE-DIFF"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "text": "SYNTHETIC-SUMMARY-KEEP",
+      "sources": [
+        "bf0ff255d2e1e705a05ebba9108b53e43ac649091db67612c091ea3ca1327f13"
+      ]
+    },
+    {
+      "text": "SYNTHETIC-SUMMARY-REMOVE",
+      "sources": [
+        "ad494f03682de011d0fd5b923bd35a8efe97cc443a30d70288b1c2fe58f39d43"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "role": "user",
+      "file": "d969979afd1a8581870b2de1cca6be01a3f03fe5755f131a7cdf3ac57b2a05f4.png"
+    },
+    {
+      "role": "assistant",
+      "file": "ef1955ae757c8b966c83248350331bd3a30f658ced11f387f8ebf05ab3368629.gif"
+    }
+  ]
+}
