@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "sessionKey": "a2e4febbd367d3c6cfea2c10b075fba2a46e52f34ab8811e70f83eb09cee096d",
+  "branch": "snapshots/91cf8ca9-20261201T134204148Z-a2e4febbd367",
+  "firstSharedAt": "2026-12-01T13:42:04.148Z",
+  "createdAt": "2026-12-01T13:40:54.380Z",
+  "title": "合成会话 B",
+  "messages": [
+    {
+      "role": "user",
+      "text": "这是工单 #8 的合成验收会话。"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-B-V1"
+    }
+  ],
+  "images": [
+    {
+      "role": "user",
+      "file": "ef1955ae757c8b966c83248350331bd3a30f658ced11f387f8ebf05ab3368629.gif"
+    }
+  ]
+}
