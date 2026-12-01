@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "sessionKey": "b88178aa07c0f8d21cf8a14de9ae46620a9b40bbda7144a2318c4c9e6cc2e202",
+  "branch": "snapshots/beb6ee1a-20261201T134632241Z-b88178aa07c0",
+  "firstSharedAt": "2026-12-01T13:46:32.241Z",
+  "createdAt": "2026-12-01T13:46:14.295Z",
+  "title": "对话快照",
+  "messages": [
+    {
+      "role": "user",
+      "text": "SYNTHETIC-B-USER-1"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-B-ANSWER-1"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-B-USER-2"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-B-ANSWER-2"
+    }
+  ],
+  "summary": [
+    {
+      "text": "The material consists only of synthetic placeholder messages and contains no identifiable objective, concrete changes, or confirmed results. No substantive summary can be provided.",
+      "sources": [
+        "0212f6f744f78a849b98f8d8ec59fcf4b7ff80f1f77d86736dfcda482928af6f",
+        "c5b4488b6f6875c882129a3d48ed6e2a3df9df35ba589f68e3e5e73e573d199f",
+        "c4eb4f74eca803f15ee9e95b93bb5c2977c7ec11acaff26bf8d15118b264225f",
+        "6c449a837bdfa8c0c067d8e0a42ec65193c1f283ed3e8c68eea4b98b046d92c8"
+      ]
+    }
+  ]
+}
