@@ -3,7 +3,7 @@
   "sessionKey": "2107ace87e224621b1e780da0bef1f4cb483d5e9b6d10439225b0ff5085865c3",
   "branch": "snapshots/353bf78a-20261201T092446811Z-2107ace87e22",
   "firstSharedAt": "2026-12-01T09:24:46.811Z",
-  "createdAt": "2026-12-01T09:24:45.014Z",
+  "createdAt": "2026-12-01T09:25:39.762Z",
   "title": "对话快照",
   "messages": [
     {
@@ -249,13 +249,13 @@
     {
       "role": "assistant",
       "text": "SYNTHETIC-ASSISTANT-V1"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-ASSISTANT-V2"
     }
   ],
   "images": [
-    {
-      "role": "user",
-      "file": "d969979afd1a8581870b2de1cca6be01a3f03fe5755f131a7cdf3ac57b2a05f4.png"
-    },
     {
       "role": "assistant",
       "file": "ef1955ae757c8b966c83248350331bd3a30f658ced11f387f8ebf05ab3368629.gif"
