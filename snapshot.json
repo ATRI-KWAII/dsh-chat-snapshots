@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "sessionKey": "9eb5e388970ed0613716b7d38b5f2532c48d4851a91eb301db7c17b6f578cb00",
+  "branch": "snapshots/b1516413-20261201T141650133Z-9eb5e388970e",
+  "firstSharedAt": "2026-12-01T14:16:50.133Z",
+  "createdAt": "2026-12-01T14:16:45.162Z",
+  "title": "对话快照",
+  "messages": [
+    {
+      "role": "user",
+      "text": "SYNTHETIC-B-USER-1"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-B-ANSWER-1"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-B-USER-2"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-B-ANSWER-2"
+    }
+  ],
+  "summary": [
+    {
+      "text": "这批材料没有包含任何实质性内容；其中只有 “SYNTHETIC-B-USER-1/2” 和 “SYNTHETIC-B-ANSWER-1/2” 这类合成占位标签。因此，无法确定目标、主要改动或已确认结果，我也不会作任何猜测。",
+      "sources": [
+        "0212f6f744f78a849b98f8d8ec59fcf4b7ff80f1f77d86736dfcda482928af6f",
+        "c5b4488b6f6875c882129a3d48ed6e2a3df9df35ba589f68e3e5e73e573d199f",
+        "c4eb4f74eca803f15ee9e95b93bb5c2977c7ec11acaff26bf8d15118b264225f",
+        "6c449a837bdfa8c0c067d8e0a42ec65193c1f283ed3e8c68eea4b98b046d92c8"
+      ]
+    }
+  ]
+}
