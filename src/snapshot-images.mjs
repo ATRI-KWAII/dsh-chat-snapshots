@@ -1,5 +1,8 @@
 import { createHash } from 'node:crypto';
+import { MAX_COMMAND_OUTPUT_BYTES } from './git.mjs';
 
+export const imageMarker = '<meta name="snapshot-images" content="1">';
+export const MAX_SNAPSHOT_IMAGE_BYTES = MAX_COMMAND_OUTPUT_BYTES;
 export const imageFilePattern = /^[a-f0-9]{64}\.(?:png|jpg|webp|gif)$/;
 
 const formats = [
@@ -11,6 +14,9 @@ const formats = [
 
 export function snapshotImage(bytes) {
   if (!(bytes instanceof Uint8Array)) throw new TypeError('Expected raster image bytes');
+  if (bytes.byteLength > MAX_SNAPSHOT_IMAGE_BYTES) {
+    throw new RangeError('Snapshot images must be 32 MiB or smaller for GitHub Pages');
+  }
   const data = Buffer.from(bytes.buffer, bytes.byteOffset, bytes.byteLength);
   const format = formats.find(([, , matches]) => matches(data));
   if (!format) throw new TypeError('Expected PNG, JPEG, WebP or GIF image bytes');

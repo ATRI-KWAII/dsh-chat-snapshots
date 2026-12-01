@@ -1,6 +1,6 @@
 import MarkdownIt from 'markdown-it';
-import { commitMarker } from '../src/snapshot.mjs';
-import { imageFilePattern } from '../src/snapshot-images.mjs';
+import { commitMarker, fileChangesMarker, summaryMarker } from '../src/snapshot.mjs';
+import { imageFilePattern, imageMarker } from '../src/snapshot-images.mjs';
 
 const markdown = new MarkdownIt({ html: false, breaks: true });
 const escapeHtml = markdown.utils.escapeHtml;
@@ -59,6 +59,9 @@ const style = `
     color: var(--muted); font-size: .8125rem; font-variant-numeric: tabular-nums;
   }
   main { padding-block: 1.5rem 4rem; }
+  .snapshot-summary { margin-block-end: 1.65rem; }
+  .snapshot-summary h2 { margin: 0 0 .5rem; font-size: 1.1rem; }
+  .snapshot-summary p { margin: .4rem 0; white-space: pre-wrap; overflow-wrap: anywhere; }
   .conversation { display: grid; gap: 1.65rem; }
   .message { min-width: 0; overflow-wrap: anywhere; }
   .message-user {
@@ -99,6 +102,13 @@ const style = `
   .prose th, .prose td { min-width: 5rem; padding: .62rem .75rem; text-align: start; vertical-align: top; }
   .prose thead { background: var(--table); }
   .prose tbody tr { border-top: 1px solid var(--rule); }
+  .file-changes { margin-top: 2.5rem; border-top: 1px solid var(--rule); }
+  .file-changes h2 { margin: 1rem 0 .75rem; font-size: 1.125rem; }
+  .file-changes details { border-bottom: 1px solid var(--rule); padding: .65rem 0; }
+  .file-changes summary { cursor: pointer; overflow-wrap: anywhere; }
+  .file-changes p { margin: .55rem 0 .25rem; color: var(--muted); font-size: .875rem; }
+  .file-changes pre { margin: 0 0 .75rem; padding: .7rem .9rem; overflow: auto;
+    background: var(--code); border-radius: .45rem; font: .875rem/1.5 ui-monospace, Consolas, monospace; }
   @media (max-width: 38rem) {
     .reader-width { width: calc(100% - 2rem); }
     .snapshot-header { padding-block: .65rem; }
@@ -129,8 +139,29 @@ export function renderHome() {
   return page('对话快照', '<h1>对话快照</h1>', '<p>使用分享链接打开一份对话快照。</p>');
 }
 
-export function renderSnapshot({ title, createdAt, messages, images = [] }, commit) {
+function renderChanges(changes) {
+  if (!changes.length) return '';
+  const files = changes.map(({ path, patches }) => {
+    const content = patches.map(({ turn, source, text, operation, coarse }) => {
+      const origin = source === 'workspace' ? '逐轮差异' : '历史文件编辑';
+      const action = operation === 'create' ? ' · 新建' : operation === 'delete' ? ' · 已删除' : '';
+      const label = `第 ${turn} 轮 · ${origin}${action}${coarse ? ' · 整段替换' : ''}`;
+      return `<p>${label}</p>${text
+        ? `<pre tabindex="0"><code class="language-diff">${escapeHtml(text)}</code></pre>`
+        : '<p>没有文本行差异。</p>'}`;
+    }).join('\n');
+    return `<details><summary><code>${escapeHtml(path)}</code></summary>${content}</details>`;
+  }).join('\n');
+  return `<section class="file-changes" aria-labelledby="changed-files"><h2 id="changed-files">改动文件</h2>${files}</section>`;
+}
+
+export function renderSnapshot({ title, createdAt, messages, images = [], changes = [], summary = [] }, commit) {
   const time = createdAtFormat.format(new Date(createdAt));
+  const sections = summary.map(({ text }) => `<p>${escapeHtml(text)}</p>`).join('');
+  const overview = sections ? `<section class="snapshot-summary"><h2>分享摘要</h2>${sections}</section>` : '';
+  const metadata = [commitMarker(commit)];
+  if (changes.length) metadata.push(fileChangesMarker);
+  if (summary.length) metadata.push(summaryMarker);
   const conversation = messages.map(({ role, text }) => {
     const [label, content] = role === 'user'
       ? ['用户', `<p class="prompt">${escapeHtml(text)}</p>`]
@@ -145,10 +176,13 @@ export function renderSnapshot({ title, createdAt, messages, images = [] }, comm
     const url = `assets/${file}`;
     return `<li><a href="${url}"><img src="${url}" alt="" loading="lazy">${label}</a></li>`;
   }).join('\n');
+  if (gallery) metadata.push(imageMarker);
   return page(title, `
       <h1>${escapeHtml(title)}</h1>
       <p class="snapshot-meta"><span>快照创建于 <time datetime="${escapeHtml(createdAt)}">${time} UTC</time></span>
         <span>${messages.length} 条消息</span></p>`,
-    `${conversation ? `<section class="conversation" aria-label="对话正文">${conversation}</section>` : ''}
-    ${gallery ? `<section class="images"><h2>图片</h2><ul>${gallery}</ul></section>` : ''}`, commitMarker(commit));
+    `${overview}
+    ${conversation ? `<section class="conversation" aria-label="对话正文">${conversation}</section>` : ''}
+    ${gallery ? `<section class="images"><h2>图片</h2><ul>${gallery}</ul></section>` : ''}
+    ${renderChanges(changes)}`, metadata.join('\n'));
 }
