@@ -1,0 +1,801 @@
+{
+  "format": 1,
+  "sessionKey": "ac6186bd4ee83926f27c44354353c0d07bb5b160279a55f005da49442aa5f8a5",
+  "branch": "snapshots/fd626069-20261201T134503802Z-ac6186bd4ee8",
+  "firstSharedAt": "2026-12-01T13:45:03.802Z",
+  "createdAt": "2026-12-01T13:44:56.002Z",
+  "title": "对话快照",
+  "messages": [
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-1"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-1"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-2"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-2"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-3"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-3"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-4"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-4"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-5"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-5"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-6"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-6"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-7"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-7"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-8"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-8"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-9"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-9"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-10"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-10"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-11"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-11"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-12"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-12"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-13"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-13"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-14"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-14"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-15"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-15"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-16"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-16"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-17"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-17"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-18"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-18"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-19"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-19"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-20"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-20"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-21"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-21"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-22"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-22"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-23"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-23"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-24"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-24"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-25"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-25"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-26"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-26"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-27"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-27"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-28"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-28"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-29"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-29"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-30"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-30"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-31"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-31"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-32"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-32"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-33"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-33"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-34"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-34"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-35"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-35"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-36"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-36"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-37"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-37"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-38"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-38"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-39"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-39"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-40"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-40"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-41"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-41"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-42"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-42"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-43"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-43"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-44"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-44"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-45"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-45"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-46"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-46"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-47"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-47"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-48"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-48"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-49"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-49"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-50"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-50"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-51"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-51"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-52"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-52"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-53"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-53"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-54"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-54"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-55"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-55"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-56"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-56"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-57"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-57"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-58"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-58"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-59"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-59"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-60"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-60"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-61"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-61"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-62"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-62"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-63"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-63"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-64"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-64"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-65"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-65"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-66"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-66"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-67"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-67"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-68"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-68"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-69"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-69"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-70"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-70"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-71"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-71"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-72"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-72"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-73"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-73"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-74"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-74"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-A-USER-75"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-A-ANSWER-75"
+    }
+  ],
+  "changes": [
+    {
+      "path": "keep-fixture.txt",
+      "patches": [
+        {
+          "turn": 1,
+          "source": "history",
+          "text": "-old\n+synthetic change for keep-fixture.txt"
+        }
+      ]
+    },
+    {
+      "path": "drop-fixture.txt",
+      "patches": [
+        {
+          "turn": 1,
+          "source": "history",
+          "text": "-old\n+synthetic change for drop-fixture.txt"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "text": "这批候选材料仅为占位内容：包含 75 轮 SYNTHETIC-A-USER 与 SYNTHETIC-A-ANSWER 对话，以及 keep-fixture.txt 和 drop-fixture.txt 的合成改动记录。没有足够证据确认实际目标、主要改动或已确认结果，因此无法进一步概括。",
+      "sources": [
+        "10833453856792bead0187fbb2948a1adf008e11acb0d55646ac0045f2fa15c6",
+        "072f27cf6f53405ca9734184a36f0a2fd71c44e2f9c20e857b11b123515bbf1a",
+        "ce05a36c03c923d9e69fe62c55cc16e2514afc63deaf2556d6fa0e1f2a8bbdf7",
+        "1e1b299fa181b99f4214d4afb0e4c1b705f30746b3ada71a49459ece61cb0099",
+        "88693ea252645a6916dce68d7718869c20c8ea9ddf9c4552dd60c82b0dc815d6",
+        "4ac3f95ec6b3e4f60efdf1c5551da6330edc76eb2f934b11914e30ee8fad0178",
+        "49b39f73e84dcd6ca5d9c19cebdc156c56f5f74e75285cf539f65964c10896d5",
+        "5471e3acb76572ba107616c5c0942a195bdf0f4159f842a903fdead07cac43c5",
+        "7e5f1d2ef4255d50159d81e4fb3ebb2c4e8bad9fcfd8f4266262d2cfbcc968bf",
+        "36fbea5df4b19af557e42cf4498686097d78baab1937a00d888e2c0ee4a51819",
+        "7e5f76bda3131aa65ce3824e1622ad973b8b33da20d1789233594e45463206d5",
+        "651bb9fa306578c866983861880a6b08bb55c075a2081c74cd46e9c16e419fdc",
+        "b714e9cd8f9048c5b58143dc2f1ae20b4668223dc89840d352d7114fc93c1a39",
+        "85eef45b2a09dff3c05d4bd8c90374a5d2f091a364ed1a21d64f686952ecc467",
+        "15a9e3cf510017222dc0a3a82648d2f31a778ad4f2d2540c3480104812932a5c",
+        "859b9d4218429bb08b18048140fb1c5b1721d171b8847497c16e5630f4585ee6",
+        "6fe4e2bfe866d9b02453dd1dba30828251488a9eb7cf805a86891f5c1f608eaa",
+        "65c420e046c35a47aff510e5af67011de1879a2e1780a94c106a38aad0ce9fbd",
+        "ad7adae17931af19ab3e7019b146393a51452b6044b9b63cf1644194ae382006",
+        "40089cc63dbe0b204c1f10f239ded7c83870c2c86be7d55e87b58521d66a906c",
+        "2e1dae08bc02f868283285576be46aaaea95ae465d2d9c07595986f6d22031a6",
+        "c57f082f5f0cc91eb900f0bb1b8dae354ae7a3f57b2151a440335a19222d622a",
+        "9a44db7c0c99f1a50250b62af841f251b03f085cc2788f25907bd01e74afca0f",
+        "0e9f248569c3f351c8f9cc942f13f6b261a051afc399946ae0663f08b1f8b33a",
+        "cbf7cdec4afdc7ab02914900781884a60867757ac19b9b14d10c8b73a88ec750",
+        "582ac08b8eaa5cb6bf23b29062e294876f6f3bc45a9712e91c193c19ff997d60",
+        "22ba6562cf19bb7ce813ca7364e2884a4376ad413632b92095cb3d2b952bc4fa",
+        "0feb4b6b9999e81ad07e9670d048f96adb5ad2bdaab20510a41e339eab40766c",
+        "7d5555dd6ce67f6f0507b1d4784cf696ebbbaa90b5449fb8fc518710bbd66d8e",
+        "fef99e1d09c8ecfe04cddafd028ebc3231b5030f95f2c6527f30a6b766b34672",
+        "429017a5ca55abf9ac756ed9865b37bba53139e7fa1d36c6e38b992958f89c24",
+        "0dbecd74cd3f90209542168a766f4e284a234ea0684e1f5e5816ac8b8995ea5d",
+        "12b905fdbcc5d2dfe987b850e02428bd179e073490082689eb9c70df91e98128",
+        "58ad00c944932a817cf58e5e1a998196b042b0e3f8ceed08b318ae8bd53dbc33",
+        "8d13b8224caaa6520be55bb0bcdbf6e2e91ca8b0e444c337090ef753e3b965cf",
+        "766256b8683deb4c3a863cf226fdfaea0003cb02e37062bb86ca176c4ea7c393",
+        "cbab5fb8b7dcc9698c49cca0c4bf655f985a858e172a008ca3ad6f88a0873aac",
+        "4ee6c46e27bc6b44266ebec69c36652e3fa24b7cc9668ed4fa5f1997c9f897ed",
+        "925c8d864236de683fdd071a083893a5522536ee23d364c29b1ac3178782907f",
+        "a229444c9627cb05396743b469568348c93d0a00c48ec250866ceb80372aff31",
+        "86cc4795f3bae7c1a0fa56abf43ac073be108e996186c08a272bf28dc3d1fcad",
+        "d78bb5569f1efeb0afacf622c3b63c6b9a066a30fb04fc362f217d7f381f37d7",
+        "11fbdfb699317e3a1d68626e2bdf4030b2ca7a4b82d9804fd3607aba79681ef6",
+        "8ef5f6cd4a5d74c171e46ea23633819fe923e86ac12774a25e7a18f8ddba39bf",
+        "48ef5046f47849ee48688bfb55b7ac9aed5abb31a2c5d736301b1586c13e056b",
+        "5ade55b8017a007f0bc28e4c8d0e8461a3d5a5ee0b95f8a3d9bade9f99d35556",
+        "304ce8a8b0dd302298aee99cbe209abf54bd40bea1b56e423a170d452fc91167",
+        "f1a4c3b6e01513fccefb3533f535e95fe16e7662dee31f02a1e42c107932227f",
+        "bcf4528993ba70c2d6887af28d86bb6fc0357826e04268c3bad16103c6e546c0",
+        "8670609d6dcf7c3f13d6dff1b57d889cfd38f5b9566dd6348851b92851843803",
+        "07299b5c662a397f6c1f236fd6af278c3285029817a56fc95082aa9ad771c4e6",
+        "39a4da4264ea02a1fc2aab0ca55156ddd2cfb1c97bbda47ea3166b5e11305423",
+        "c663bc181895785fcb68b8d57dca2fe42d0a3cf4df1b216e978ef42edd1f9786",
+        "e737bdb07b8d7623f9e1af77c1ca9aa2145d9aa33ddb8baf062906aee49599c7",
+        "20698c1d2e715dc77632f85f8b008fcf1a7b9c072da75ce70c28e56e11c8e575",
+        "6ddf964a0838c58ab04dcb6eba83f17b6b4fb8cd38fd4e733cf4f8a4b340ef51",
+        "fd717dd674b578d4a02e98df7b56fb829677ca2d0dfcd7dfa4cb44805d004049",
+        "249549900ed7401351d827569db112650ef9a078cc5ae8e3f0aace8d518abcc0",
+        "78406e1c20982f5348047171063b4dc48c1e72b09d81659cea53fb1ba4f0f0ec",
+        "2be1c829a6ff57dc202c25bf1051bb9d25282a4f6e31a0f61b2756a890339809",
+        "4158645b743a37b30f32dc4e7aa4ee7c0e663d858b1c114fc8bfbe28f025b3af",
+        "44f875b4ee369cc1482d20d1440312c2ae93f640167854bdabf0b05f8799a02b",
+        "78e6c6fb2535e42e4d5c12d8e17c4b9e8148ec6956ca3ee098fdc7d910103850",
+        "23946dda0c7431a898c32dae0c494f030a95646028a497b117dac1d0471fab58",
+        "37ebc254f35b11965d8ed1dad2047a8752b6700f62bfd3f77cea07582dff49de",
+        "63de67732a1b1667b427980760f57665bfd0e1ea620e02814be6d511b9ca4fda",
+        "a365411896eace1b316e849d90da759073841586d804e1c6d444abd536af4125",
+        "f5cb3eb626ccb67cdcf87e6f3c12a1213d3b6f4ef65a643e77432e6338e9d7ae",
+        "0d4d06b8a59c1c71883821c0b57c41a37169b28653a751d71c07fe32642c1d6d",
+        "1c2c98517bba21f1f5b0396b073b31ec5a2d81e2f4713a6ee4972ddee3426953",
+        "65a6e23ec64af21264b8f24f11df07bc3b2ae92fe8929c81363537c718f27a06",
+        "061c76c308753a7be16ed4d1f262ce9e097894a46d28cd1cf7ddffcba9d6db36",
+        "638b372057d4fe28aca862311cc86d432fbfc1b3dfc3c7193aff52daa2deb1e7",
+        "d6556314d70261e2ee472e3b0a256ad550962e96ea8b91893324f0a8f928899a",
+        "4595b3b507686860341e6135e48c2aadb1ad3a514813ec7c13746d58a5905785",
+        "8efe34c305e5e2a6dc416b8b4d71c246ef0d7ee9faa6318609cec3caaf5d61e9",
+        "068a975a82f28a032ba70b48f3395127340a3c7b8d3813c04fb809179b5f9ae1",
+        "efb97a7306940ff4b71d40033d3dbddc8b85421d54bd073675d8d4a4635c6658",
+        "bc3bb1be3ac7ac3ab93dcd0429c6c7960360f4a2491e5d937f34372594cf2e77",
+        "2b554815b4d5e5ddc1cd503056b6aef2bd7d6979bcbf479692cc3ece36573ecd",
+        "3fb60200245a8c4cf588ce407e3bb5876a7be4a332c0ff4dd4fe5e03fe32e174",
+        "42c0a463df7d2805b4fd8a796180fdf4a0cfac19e3e7d840e3fbe43ffad1f574",
+        "61a35d9abe5ce6e2af78bb94619d8e5e93beb8fe79a4147797eb8ba12b4761cb",
+        "08d66aa8deac6d81e3cf2db378831c6f57d5ee99816854d77aa24948029fecff",
+        "5aaffdf24062f12bab57bb012bc08a32f897965411d17f2334b022f8d18757fb",
+        "465af4c965cc91fb706fc82dee6249d54be39b6d7f7d5a5aebdc6e4b670181dc",
+        "4f1797d455a20f9e833556bf0422f98c4e216a95cf8aecaaff5091d5ffc9d064",
+        "cd19507035a09625d5d3ca83ed19c6ea86a8ac705243d08fe8ffcd1b2e88cb4a",
+        "655d5e6f86635961bc2cb0a040175ffd951e8d1c7b35c5f1ee89c97062db136c",
+        "763120895d646c996372ddc22cf451910d57513c3ce1fe4711fea22d971f1ce7",
+        "bdc675d8579c6c256e2f5207ab279493ed76991e8df906af7c825e1aa1936a8d",
+        "229165e05e13b090496304bc5de5dd3f261dc17d86cc119f57c7422ef993360d",
+        "ea0a87d3e14598b52c5ece313afa36c26a446a803b6cebefa22267caeaac2b34",
+        "21ea49b0cbe879d996c8a4bf50434d0d41e4b8809196927dbf80d0663f90be04",
+        "f275dcf1050bb130d7721bab8a34d1d8c636e68bf53a0428ac61876319dac67d",
+        "a84f4fbedf78d030787f313754ed9163bb2859974cb08463239882815f1120b7",
+        "bcd8c78bb788d772180a6224abb34c2d7ad842b7844412c125fc6ab637d5c12e",
+        "5439db4e119da4e15f4ea8d8f9a7bfc716534b63d730212503ae20f60c7d2b0a",
+        "986c5b8ca1046d34cbcdd2058a5921d196acc0409c8f9f9408f0453c8696166c",
+        "fa127f91d57230983add8d18fe056908574e94549f35b46c218e661a13347c65",
+        "c1e3ebafcd368732e506c094d83b27b4904e923de2bb5eda7461a228c35603db",
+        "88a8a3b967038cac7921e91dc3ac768b6f7011818ab822f7e7113a182a1218e5",
+        "ad0f56e55b7f84fd1b541c2f8cb5f1f7e7f87f7c86a02f012c841961c901a93c",
+        "55b7a481a6d12b7f326657c688d0d5662ac6508338097091bc7501b4631ec979",
+        "7eb691926955444bb3699bc9240867f707e2364a401192e5ea87e381a404dcb3",
+        "f80d96e374ab5e436db98b6a0125ba2b0f5e8044263f982d07575d071f876835",
+        "bf46d069a7e631f118bfcfbeb32505ddb35cba258973a87657a8b01ab9b0bebf",
+        "295db68fb7e3bd8bbe70f3ab9b4e17e67c9f0b2d103b9dd167f48e15b673a599",
+        "ec6be5f5ba61182fb5ba56df55535fb0481f7ad4f531110c5ed8efca5113fac5",
+        "abdfccf91073f2b89bb14508d85372ec6cf0572a799bd5052512ee92536cfc73",
+        "c8d39e806ec208278a01f85fc8a5384e309b5276757ade50013f148d9032ffa9",
+        "55a41453a320982f95da968df175c202e4c08ef0b87d0df88d4e88a82a54962a",
+        "612bbfa7d6fc50b357194d9932e84b8efe7c494bf4052ddb40f5039f1601a1ce",
+        "307f934b2551a862620a61e3b67050f70bcf3bf61400fd76ab8547e6001c7160",
+        "3f0439b4564c78c8fcf7c6a0d89a999477e3186ccfd36f95e585e812411ad872",
+        "11491ed7acba10201d5dae8427d3b8f0c38fc04258ea010b56226902455dc59b",
+        "21a2825f00d18ede084124c80f4483841c70833b3832cbdda89100f964d43e12",
+        "3ce211d0bbbc9a0badee9ac5ed4cb52dfdfcf92e182ed1a5fac35258f3149b50",
+        "65572a2fd6e7a32f7454db15e32152a5700efa28794c4cc7e1ab6351542519f8",
+        "419e110e41d4ba13ca6bbc7d72f5f41aa1474f74a01e7e5bbbda4cbb71146773",
+        "85d53589a9078feeeaae0be73a69df84e9ca07cd5eae0e5bca6242a12c66a99b",
+        "76d682c6ecbac3a30fbc6d7e2d6c4fcfbe524d667511c451d97ded66561e548e",
+        "3d0826de9d72de8905ed7f5b063ddf960c04b4a3707e93c85ede398b6ba6ac7f",
+        "1bcbcb6aa0924a7e018a70a21f486a329ad4960af831a06c19e5b59778f0be97",
+        "8ded08b1efe30d6bb99043fa2d20e6e56a11dcdaa7326bb8d010c6c0c2ed9fa9",
+        "954b20b781181da3190f7981e3f454c89f7bc8cf77d704f0efd615ca2191cff0",
+        "9d5afeb99c824b76ac244d3d1c0784c4ceaaca3e8dcd72c18e8fbd036feb339d",
+        "fab594e8a706cb50b3deb4cf1273d06ed96d711764447c036bcbba536927e9dc",
+        "35f4685c65a0a78039909e20db772a522e2a1e27e2b54ef86ca038044e8a84ed",
+        "530d12f49935b7aaf6ffe2fcdf180b99c597c1092046ad548ea0400d8aaed5a2",
+        "b18ebaa526c8147e981fa6530083170ac4992cd0b02465ddbc8ab979ce4f95aa",
+        "41a3527d698d996df27350c87a09b1a367005f236abb5cb22c36ce769e8e7c6e",
+        "4fa78dfeef19d2fcd47e1bbe626667af704888dba4486586cdc12311eb44ab9d",
+        "3fa0f14dae12f62fffaaf16d9e89fe2c280e486a06181b73ce0a65ce99286fdd",
+        "3f3e3e40e2704a6c8ceb0d39e982fbcb02b57fc704c31722358564c24adf958b",
+        "59502c706b9fa3dfeeda9438b1bedc54e72f23607481dcd56a783e76c7fb287d",
+        "f0116b230f3f2efedbdd08c249fec8de6349949ab1009688895f02b0af6c3d66",
+        "d06b220078dbb00c0df0c96aaf428d018f446fa0fd14b5a80e099a627bd2be0a",
+        "b1ac3bc63a2009a82aee7ae8ca0348c742f5589fa64931c8a326628cd3307e92",
+        "ad581b94db74a87c07f42cf7bb261f35f8225158a35b57e8331085e245de4ced",
+        "9a760fc3e11fd0546496efbaefef0daa630d3ede65a6d89bd7759bd8f4dcbf4d",
+        "ec79782ea44b3e73b203c154f143ea1a07df2e8a7db3af0e1e73086dac2d23b0",
+        "65f9d2e80f3dbe5b0b6000b7af7dd9ff9c69ca4e00c3e8df60ec89f87707c750",
+        "d69e44ce1e5a1427ea674af42233f701dc65c0aa93309d62d486851e4746d70f",
+        "36adf5b6980c2dca13eab0d2cd8c1a59b71a5d32d76f98ea845bdf874df3cbff",
+        "b4db38457a4076312d1740c42e0021cc13fd49e24b92d83dd6ba635966672afe",
+        "65b4d52d80b461dfbfe6b9dd38e00f86acdb972171f4eff15bd2e265f890b346",
+        "22f8681ff7edb8249ba28aefef9fcf9da3d791d8179f04cc388af0745e88d641",
+        "a344117f0fb1ff5b500df32c31d03522f87368a3252f419897327128dc44d3e4",
+        "998c7cfbb116c2c7d60135c9e83cf339cc6fd2ca7f8637443e4ddc7a0f927e44",
+        "ce83ea96a35536f3bbb76b466c06171da505eac07511e175c6f9aa6959affea2",
+        "0863f1fac5f9c168cff8920b58bfb93e1c6cd86e913d2181cf4ff99c303903c8"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "role": "user",
+      "file": "855ce7f11263a868ad67403a9f035dc3e25abc47ec141b11cd5a97b3d68c5ab1.png"
+    },
+    {
+      "role": "assistant",
+      "file": "4ac308636ef1d71e232de9211d0195e84a7b292570679e6c36391c12470e8047.png"
+    }
+  ]
+}
