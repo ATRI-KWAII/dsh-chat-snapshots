@@ -1,0 +1,264 @@
+{
+  "format": 1,
+  "sessionKey": "2107ace87e224621b1e780da0bef1f4cb483d5e9b6d10439225b0ff5085865c3",
+  "branch": "snapshots/353bf78a-20261201T092446811Z-2107ace87e22",
+  "firstSharedAt": "2026-12-01T09:24:46.811Z",
+  "createdAt": "2026-12-01T09:24:45.014Z",
+  "title": "对话快照",
+  "messages": [
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-02"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-03"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-04"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-05"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-06"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-07"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-08"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-09"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-10"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-11"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-12"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-13"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-14"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-15"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-16"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-17"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-18"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-19"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-20"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-21"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-22"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-23"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-24"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-25"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-26"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-27"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-28"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-29"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-30"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-31"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-32"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-33"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-34"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-35"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-36"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-37"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-38"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-39"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-40"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-41"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-42"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-43"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-44"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-45"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-46"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-47"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-48"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-49"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-50"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-51"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-52"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-53"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-54"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-55"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-56"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-57"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-58"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-59"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-USER-60"
+    },
+    {
+      "role": "user",
+      "text": "SYNTHETIC-IMAGE-PROMPT"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-ASSISTANT-V1"
+    }
+  ],
+  "images": [
+    {
+      "role": "user",
+      "file": "d969979afd1a8581870b2de1cca6be01a3f03fe5755f131a7cdf3ac57b2a05f4.png"
+    },
+    {
+      "role": "assistant",
+      "file": "ef1955ae757c8b966c83248350331bd3a30f658ced11f387f8ebf05ab3368629.gif"
+    }
+  ]
+}
