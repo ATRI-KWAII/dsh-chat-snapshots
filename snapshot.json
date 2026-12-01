@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "sessionKey": "1efaeb1044b3243e9ee380edf84791025913f948f3222efb83239e95dd02c3b9",
+  "branch": "snapshots/ae0f20be-20261201T120335751Z-1efaeb1044b3",
+  "firstSharedAt": "2026-12-01T12:03:35.751Z",
+  "createdAt": "2026-12-01T12:03:34.819Z",
+  "title": "纯文本合成会话 C",
+  "messages": [
+    {
+      "role": "user",
+      "text": "这是工单 #8 的合成验收会话。"
+    },
+    {
+      "role": "assistant",
+      "text": "SYNTHETIC-C-V1"
+    }
+  ]
+}
