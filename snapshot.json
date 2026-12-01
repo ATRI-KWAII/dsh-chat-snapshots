@@ -3,13 +3,9 @@
   "sessionKey": "ac6186bd4ee83926f27c44354353c0d07bb5b160279a55f005da49442aa5f8a5",
   "branch": "snapshots/fd626069-20261201T134503802Z-ac6186bd4ee8",
   "firstSharedAt": "2026-12-01T13:45:03.802Z",
-  "createdAt": "2026-12-01T13:44:56.002Z",
+  "createdAt": "2026-12-01T13:47:46.045Z",
   "title": "对话快照",
   "messages": [
-    {
-      "role": "user",
-      "text": "SYNTHETIC-A-USER-1"
-    },
     {
       "role": "assistant",
       "text": "SYNTHETIC-A-ANSWER-1"
@@ -617,23 +613,12 @@
           "text": "-old\n+synthetic change for keep-fixture.txt"
         }
       ]
-    },
-    {
-      "path": "drop-fixture.txt",
-      "patches": [
-        {
-          "turn": 1,
-          "source": "history",
-          "text": "-old\n+synthetic change for drop-fixture.txt"
-        }
-      ]
     }
   ],
   "summary": [
     {
-      "text": "这批候选材料仅为占位内容：包含 75 轮 SYNTHETIC-A-USER 与 SYNTHETIC-A-ANSWER 对话，以及 keep-fixture.txt 和 drop-fixture.txt 的合成改动记录。没有足够证据确认实际目标、主要改动或已确认结果，因此无法进一步概括。",
+      "text": "这批材料中的对话均为合成占位内容，无法确认具体目标或实质性讨论结果。唯一明确的记录是 keep-fixture.txt 在第 1 轮发生变更：删除“-old”，新增“synthetic change for keep-fixture.txt”。",
       "sources": [
-        "10833453856792bead0187fbb2948a1adf008e11acb0d55646ac0045f2fa15c6",
         "072f27cf6f53405ca9734184a36f0a2fd71c44e2f9c20e857b11b123515bbf1a",
         "ce05a36c03c923d9e69fe62c55cc16e2514afc63deaf2556d6fa0e1f2a8bbdf7",
         "1e1b299fa181b99f4214d4afb0e4c1b705f30746b3ada71a49459ece61cb0099",
@@ -783,8 +768,7 @@
         "22f8681ff7edb8249ba28aefef9fcf9da3d791d8179f04cc388af0745e88d641",
         "a344117f0fb1ff5b500df32c31d03522f87368a3252f419897327128dc44d3e4",
         "998c7cfbb116c2c7d60135c9e83cf339cc6fd2ca7f8637443e4ddc7a0f927e44",
-        "ce83ea96a35536f3bbb76b466c06171da505eac07511e175c6f9aa6959affea2",
-        "0863f1fac5f9c168cff8920b58bfb93e1c6cd86e913d2181cf4ff99c303903c8"
+        "ce83ea96a35536f3bbb76b466c06171da505eac07511e175c6f9aa6959affea2"
       ]
     }
   ],
@@ -792,10 +776,6 @@
     {
       "role": "user",
       "file": "855ce7f11263a868ad67403a9f035dc3e25abc47ec141b11cd5a97b3d68c5ab1.png"
-    },
-    {
-      "role": "assistant",
-      "file": "4ac308636ef1d71e232de9211d0195e84a7b292570679e6c36391c12470e8047.png"
     }
   ]
 }
